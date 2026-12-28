@@ -1,0 +1,7 @@
+# Versions used for the book (Python 3.13). Colab has newer or older ones; the printed numbers may then differ in the last digits.
+numpy==2.5.3
+matplotlib==3.11.2
+scikit-learn==1.9.1
+torch==2.16.0
+torchvision==0.29.2
+gymnasium==1.4.0

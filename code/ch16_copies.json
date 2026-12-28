@@ -1,0 +1,92 @@
+{
+ "pairs": {
+  "same": 6947,
+  "mirrored": 3477,
+  "upside down": 3462,
+  "half turn": 562
+ },
+ "groups": [
+  17984,
+  11491
+ ],
+ "copies": [
+  3886,
+  14228
+ ],
+ "random": [
+  {
+   "n": 8000,
+   "copy in training": 0.396875,
+   "copy in training, cracks": 0.631735783461634,
+   "pixels nearest": 0.107,
+   "pixels nearest, with copy": 0.004094488188976378,
+   "pixels nearest, no copy": 0.17471502590673574,
+   "resnet": 0.003125,
+   "missed": 0.0029798857710454435,
+   "false": 0.0032720865844450037,
+   "colour": 0.035125
+  },
+  {
+   "n": 8000,
+   "copy in training": 0.389,
+   "copy in training, cracks": 0.6223165252121817,
+   "pixels nearest": 0.108125,
+   "pixels nearest, with copy": 0.0035347043701799484,
+   "pixels nearest, no copy": 0.17471358428805236,
+   "resnet": 0.001625,
+   "missed": 0.00199700449326011,
+   "false": 0.0012518778167250877,
+   "colour": 0.03225
+  },
+  {
+   "n": 8000,
+   "copy in training": 0.3975,
+   "copy in training, cracks": 0.6272410358565738,
+   "pixels nearest": 0.117375,
+   "pixels nearest, with copy": 0.007232704402515723,
+   "pixels nearest, no copy": 0.1900414937759336,
+   "resnet": 0.002375,
+   "missed": 0.0022410358565737054,
+   "false": 0.0025100401606425703,
+   "colour": 0.037
+  }
+ ],
+ "group": [
+  {
+   "n": 7994,
+   "copy in training": 0.0,
+   "copy in training, cracks": 0.0,
+   "pixels nearest": 0.13147360520390292,
+   "pixels nearest, with copy": null,
+   "pixels nearest, no copy": 0.13147360520390292,
+   "resnet": 0.002626970227670753,
+   "missed": 0.0025220680958385876,
+   "false": 0.002730206006453214,
+   "colour": 0.03590192644483362
+  },
+  {
+   "n": 7925,
+   "copy in training": 0.0,
+   "copy in training, cracks": 0.0,
+   "pixels nearest": 0.1313564668769716,
+   "pixels nearest, with copy": null,
+   "pixels nearest, no copy": 0.1313564668769716,
+   "resnet": 0.002018927444794953,
+   "missed": 0.0018041237113402063,
+   "false": 0.0022249690976514215,
+   "colour": 0.027886435331230284
+  },
+  {
+   "n": 8033,
+   "copy in training": 0.0,
+   "copy in training, cracks": 0.0,
+   "pixels nearest": 0.12809660151873523,
+   "pixels nearest, with copy": null,
+   "pixels nearest, no copy": 0.12809660151873523,
+   "resnet": 0.002116270384663264,
+   "missed": 0.0027153789187854853,
+   "false": 0.0015067805123053742,
+   "colour": 0.036474542512137435
+  }
+ ]
+}

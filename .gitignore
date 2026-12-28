@@ -1,0 +1,10 @@
+notebooks/data/
+notebooks/concrete.csv
+notebooks/crack_sample.zip
+notebooks/crack_copies.jpg
+notebooks/co2_mm_mlo.csv
+notebooks/vitruvius_books.txt
+notebooks/words_small.npz
+notebooks/gpt_vitruvius.pt
+__pycache__/
+.ipynb_checkpoints/
