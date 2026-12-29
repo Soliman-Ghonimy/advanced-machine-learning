@@ -1,5 +1,5 @@
 """Chapter 18, experiments 1 and 2: strings of digits written backwards with attention, and with a small transformer.
-Same task, same number of steps as in Section 17.6. Run: python3 ch18_experiments.py [1 2]   (about 25 minutes on two cores)"""
+Same task, same number of steps as in Section 17.7. Run: python3 ch18_experiments.py [1 2]   (about 25 minutes on two cores)"""
 import json, os, sys, time
 import torch
 from torch import nn

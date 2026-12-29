@@ -17,6 +17,9 @@ Changes: 400 pictures (200 of each class, no copies) made smaller to 112 x 112 p
 Oceanography, file of 16 December 2026, unchanged. The header of the file names the conditions of use.
 The values before May 1974 come from Scripps, whose data are under CC BY 4.0 (scrippsco2.ucsd.edu).
 
+`nile.csv`: yearly flow of the Nile at Aswan, 1871 to 1970, in 10^8 cubic metres; G. W. Cobb, The problem of the Nile, *Biometrika* 65(2),
+243-251, 1978; taken from the Python package statsmodels, where it is marked as public domain.
+
 `vitruvius_books.txt`: the ten books of *The Ten Books on Architecture* by Vitruvius, translated by Morris Hicky Morgan (Harvard University
 Press, 1914), public domain in the USA, made from the text of Project Gutenberg (eBook 20239) with `code/ch18_text.py`: without licence text,
 preface, contents, notes, captions and index; accents removed. This is not a Project Gutenberg edition.
@@ -25,3 +28,20 @@ preface, contents, notes, captions and index; accents removed. This is not a Pro
 word (nlp.stanford.edu/projects/glove), Public Domain Dedication and License 1.0; stored with half precision.
 
 `gpt_vitruvius.pt`: weights of the small GPT of Section 18.6, first of three runs, half precision; trained with `code/ch18_gpt.py`.
+
+`contract.txt`, `contract_questions.txt`, `contract_absent.txt`: a contract with 45 clauses, 50 questions with the number of the right clause,
+and 14 questions that it does not answer; written for Chapter 24. Not a legal text. Free to use under the licence of this repository.
+
+`contract_vectors.npz`: the words of these three files from the GloVe vectors "Wikipedia 2014 + Gigaword 5", 300 numbers for each word
+(nlp.stanford.edu/projects/glove), Public Domain Dedication and License 1.0; stored with half precision.
+
+`net3.npz`: the water network Net3, one of the examples of EPANET (United States Environmental Protection Agency, public domain), read with the
+Python package WNTR (github.com/USEPA/WNTR). It holds the largest part that is connected by pipes: 94 junctions with positions (`P`), 115 pipes
+(`E`) with their strength (`c`, the flow for a loss of one metre), and the heads in metres at every hour (`H`, `t`), computed by EPANET.
+
+`water_fill0.pt`: the network of Section 23.7, trained by `code/ch23_water.py` on 3,000 invented towns (26,257 weights, made for this book).
+
+`crack_unet.pt`: the U-Net of Section 16.6, trained by `code/ch16_segment.py` on painted cracks (271,909 weights, half precision).
+
+`clothes_sentences.pt`: decoder, reader of sentences and noise network of Section 19.8, trained by `code/ch19_steer.py` on Fashion-MNIST
+(Xiao, Rasul and Vollgraf, 2017, MIT licence); half precision. Both files were made for this book.

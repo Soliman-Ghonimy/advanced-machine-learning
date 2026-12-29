@@ -8,7 +8,7 @@
 #  4. few training mixes: least squares and ridge
 #  5. gradient descent: steps needed with and without scaling
 #  6. one split in detail: weights, residual error, the new mix of the text
-# Writes ch05_results.json.  Data: Yeh 1998 (UCI, CC BY 4.0).
+# Writes ch05_results.json (then run ch05_robust.py, which adds a key).  Data: Yeh 1998 (UCI, CC BY 4.0).
 # ===================================================================
 import json, os, warnings
 import numpy as np

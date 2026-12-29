@@ -103,7 +103,17 @@ def cost(K):                                                                    
 push = 1
 for n in (10, 20, 50, 100, 400):
     c = [cost(lqr(*learn(n, s, push))) / cost(K) for s in range(100)]; print("%3d decisions (%5.1f s): median %.3f, worst tenth %.3f times the best cost" % (n, n / 4, np.median(c), np.percentile(c, 90)))"""),
-M("""## 8. Your turn
+M("""## 8. An opponent who learns too (Section 22.8)
+The contractor saves with probability p, the owner inspects with probability q. Both follow their own gradient. The present policies turn in
+circles; look at the means over time. Then change the penalty -2 to -4 (**Exercise 22.13**)."""),
+C("""G = np.array([[0., 1.], [4., -2.]])                                                      # rows: follow, save; columns: pass, inspect
+gain = lambda p, q: np.array([1 - p, p]) @ G @ np.array([1 - q, q]); sig = lambda z: 1 / (1 + np.exp(-z)); a = b = 0.0; H = []
+for t in range(6000):
+    p, q = sig(a), sig(b); H.append((p, q)); a, b = a + 0.1 * p * (1 - p) * (gain(1, q) - gain(0, q)), b - 0.1 * q * (1 - q) * (gain(p, 1) - gain(p, 0))
+H = np.array(H); print("present:", H[-1], " mean over time:", H.mean(0)); den = G[0, 0] - G[0, 1] - G[1, 0] + G[1, 1]
+print("equilibrium:", (G[0, 0] - G[0, 1]) / den, (G[0, 0] - G[1, 0]) / den)
+plt.figure(figsize=(3.2, 2.8)); plt.plot(H[:1500, 0], H[:1500, 1], lw=0.8); plt.plot(*H.mean(0), "*", ms=11); plt.xlabel("saves, p"); plt.ylabel("inspects, q"); plt.show()"""),
+M("""## 9. Your turn
 1. **Exercise 22.12.** Set `push = 4` in Part 7. By how much does the extra cost fall for 50 decisions?
 2. In Part 6 start the buildings with three times as large a motion (`3 * rng.normal`). Does PPO now survive the storm?
 3. In Part 5 give the force a limit: `np.clip(..., -0.5, 0.5)`. Is the exact rule still the best? Try a damper with another `k`."""),

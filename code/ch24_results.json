@@ -1,0 +1,1802 @@
+{
+ "find": {
+  "words": {
+   "recall": [
+    0.18,
+    0.24,
+    0.28,
+    0.3,
+    0.3
+   ],
+   "places": [
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    1,
+    45,
+    45,
+    2,
+    45,
+    45,
+    45,
+    45,
+    1,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    1,
+    45,
+    3,
+    1,
+    45,
+    45,
+    1,
+    1,
+    45,
+    45,
+    3,
+    45,
+    45,
+    45,
+    45,
+    45,
+    4,
+    1,
+    45,
+    45,
+    45,
+    1,
+    1,
+    2,
+    45,
+    2,
+    45,
+    45
+   ],
+   "top": [
+    [
+     3.0066592884779593,
+     3.462952991702072,
+     3.3290503793630095,
+     3.2051175359360387,
+     3.1465481815140692,
+     3.685300816302717,
+     0.0,
+     3.39468175762529,
+     4.440623375204939,
+     3.685300816302717,
+     3.765900601949256,
+     0.0,
+     4.8999953426076,
+     3.1465481815140692,
+     0.0,
+     3.3290503793630095,
+     0.0,
+     3.0066592884779593,
+     3.2051175359360387,
+     2.8322707532717,
+     0.0,
+     3.685300816302717,
+     2.8337722937189875,
+     0.0,
+     8.074542667392517,
+     5.406498025727723,
+     0.0,
+     3.1465481815140692,
+     3.462952991702072,
+     3.685300816302717,
+     0.0,
+     3.534026622758644,
+     2.062537695645521,
+     3.3290503793630095,
+     3.3290503793630095,
+     2.6058096799626687,
+     2.6147502771761797,
+     2.8322707532717,
+     1.3773839501175817,
+     3.3290503793630095,
+     2.7150142453998454,
+     3.0356047249769875,
+     3.39468175762529,
+     5.021020040816208,
+     5.211619359925337,
+     2.6058096799626687,
+     0.0,
+     3.4742978902998027,
+     2.903597248209553,
+     5.14246348697709
+    ],
+    [
+     3.462952991702072,
+     4.754382248946413,
+     3.39468175762529,
+     0.0,
+     2.669537067090627,
+     9.003162168746906,
+     2.8337722937189875,
+     0.0,
+     2.71207079266866,
+     2.903597248209553,
+     3.135359495827066,
+     1.8952178455010846,
+     3.2659086473514884,
+     0.0
+    ]
+   ],
+   "auc": 0.5735714285714286
+  },
+  "vectors": {
+   "recall": [
+    0.2,
+    0.3,
+    0.36,
+    0.56,
+    0.72
+   ],
+   "places": [
+    10,
+    4,
+    1,
+    13,
+    10,
+    3,
+    1,
+    5,
+    2,
+    2,
+    3,
+    4,
+    5,
+    1,
+    41,
+    1,
+    14,
+    27,
+    4,
+    4,
+    7,
+    4,
+    1,
+    8,
+    11,
+    21,
+    20,
+    1,
+    6,
+    1,
+    2,
+    2,
+    1,
+    6,
+    16,
+    1,
+    18,
+    20,
+    1,
+    18,
+    6,
+    7,
+    25,
+    2,
+    5,
+    14,
+    31,
+    5,
+    4,
+    3
+   ],
+   "top": [
+    [
+     0.7503823082784664,
+     0.855885479893393,
+     0.8157899717740096,
+     0.7596063926947143,
+     0.5501852038149693,
+     0.6459956835043679,
+     0.6320990411473033,
+     0.7676916087793176,
+     0.7432598872135222,
+     0.5417134912928203,
+     0.7894770633084696,
+     0.5971436502507181,
+     0.7039309483821177,
+     0.7573349093843923,
+     0.744754886737112,
+     0.6352752148992237,
+     0.4959770078326352,
+     0.5370125422998986,
+     0.7127986135551592,
+     0.6596078387066845,
+     0.7634761460811951,
+     0.6132911450348427,
+     0.7553449361588649,
+     0.7414134966397585,
+     0.8008636527887364,
+     0.7893178777524512,
+     0.7427230247015719,
+     0.7541060127570487,
+     0.5992938371541978,
+     0.7639739842198149,
+     0.5695111861711151,
+     0.7030772374972079,
+     0.6908394989099806,
+     0.6798892113528756,
+     0.7164671996101621,
+     0.6501650260713143,
+     0.7437116497088405,
+     0.6394687298983424,
+     0.7746012524673025,
+     0.761187293453977,
+     0.7444303561398273,
+     0.8206180200601367,
+     0.6535022285663328,
+     0.6072170439409228,
+     0.7655348452246951,
+     0.7556244684624407,
+     0.612624173788517,
+     0.8102799992723461,
+     0.7916386045039897,
+     0.7637564727378572
+    ],
+    [
+     0.485374748900826,
+     0.8082434658524892,
+     0.6844188321347291,
+     0.33114138878202404,
+     0.745624810757322,
+     0.7526337379838196,
+     0.6200649131205306,
+     0.567499239447631,
+     0.5563239160479911,
+     0.6971453296154169,
+     0.6460343677271934,
+     0.701155323946469,
+     0.631270371785466,
+     0.45604793332397353
+    ]
+   ],
+   "auc": 0.71
+  },
+  "shared": {
+   "recall": [
+    0.38,
+    0.5,
+    0.56,
+    0.68,
+    0.82
+   ],
+   "places": [
+    4,
+    9,
+    2,
+    9,
+    8,
+    1,
+    1,
+    1,
+    1,
+    1,
+    5,
+    1,
+    12,
+    2,
+    32,
+    1,
+    2,
+    23,
+    3,
+    1,
+    1,
+    8,
+    1,
+    32,
+    13,
+    2,
+    34,
+    1,
+    3,
+    1,
+    1,
+    1,
+    2,
+    11,
+    5,
+    1,
+    5,
+    4,
+    1,
+    10,
+    3,
+    7,
+    2,
+    1,
+    1,
+    10,
+    22,
+    1,
+    11,
+    4
+   ],
+   "top": [
+    [
+     0.37742283305132307,
+     0.2978483573980778,
+     0.28389831523410813,
+     0.35616601945375564,
+     0.2917566026741864,
+     0.2860608606203046,
+     0.2829556357938009,
+     0.365584762992001,
+     0.3668467235103674,
+     0.2519468735115377,
+     0.24237343733103536,
+     0.24202487124688968,
+     0.25786459934031464,
+     0.21335966559005637,
+     0.26851427764005237,
+     0.26224508784795286,
+     0.21178433941685493,
+     0.27510949764711407,
+     0.4115566064794548,
+     0.21649484316861678,
+     0.386439302507109,
+     0.3167647195556512,
+     0.28589696050440316,
+     0.25575479493186903,
+     0.47473328772520385,
+     0.19257943223562957,
+     0.24235334611430615,
+     0.40637445772845965,
+     0.2818484187549779,
+     0.3536614267576107,
+     0.2732038656647453,
+     0.24014945684709138,
+     0.2540453001604365,
+     0.162178549286299,
+     0.21742627253696262,
+     0.21624551837111372,
+     0.23702793206588885,
+     0.20249732055960717,
+     0.48953252173099365,
+     0.2675050764139385,
+     0.27721699817115947,
+     0.33476808834318245,
+     0.2063897059175004,
+     0.402015949157873,
+     0.309934452888879,
+     0.2588899794745497,
+     0.3224253383626984,
+     0.27328319896316844,
+     0.27869380575245417,
+     0.326864196313981
+    ],
+    [
+     0.2596423614765008,
+     0.5289548728091904,
+     0.37501340999332167,
+     0.24447505486654608,
+     0.41396356170963466,
+     0.5131467281303634,
+     0.35970955519510506,
+     0.24796430340589148,
+     0.2516844573930473,
+     0.5054466055354612,
+     0.3046907403512283,
+     0.3366835385986491,
+     0.29748227236572256,
+     0.21725762176539004
+    ]
+   ],
+   "auc": 0.34714285714285714
+  },
+  "no common word": 35,
+  "length": [
+   45,
+   1934
+  ],
+  "room": {
+   "0": [
+    0.64,
+    45,
+    177.88
+   ],
+   "20": [
+    0.64,
+    193,
+    196.0
+   ],
+   "50": [
+    0.54,
+    77,
+    189.4
+   ],
+   "100": [
+    0.46,
+    38,
+    182.04
+   ],
+   "200": [
+    0.48,
+    19,
+    196.04
+   ]
+  }
+ },
+ "pairs": {
+  "n": 6000,
+  "curve": [
+   [
+    50,
+    0.6786414384841919,
+    0.6150000095367432
+   ],
+   [
+    100,
+    0.6418344974517822,
+    0.6269999742507935
+   ],
+   [
+    150,
+    0.6555284857749939,
+    0.6159999966621399
+   ],
+   [
+    200,
+    0.6288689970970154,
+    0.6230000257492065
+   ],
+   [
+    250,
+    0.630172610282898,
+    0.6230000257492065
+   ],
+   [
+    300,
+    0.640731692314148,
+    0.621999979019165
+   ],
+   [
+    350,
+    0.6425196528434753,
+    0.6179999709129333
+   ],
+   [
+    400,
+    0.6612958908081055,
+    0.6029999852180481
+   ],
+   [
+    450,
+    0.6679934859275818,
+    0.6190000176429749
+   ],
+   [
+    500,
+    0.7047094106674194,
+    0.6200000047683716
+   ],
+   [
+    550,
+    0.7081710696220398,
+    0.597000002861023
+   ],
+   [
+    600,
+    0.6356310844421387,
+    0.6230000257492065
+   ]
+  ],
+  "loss": 0.6288689970970154,
+  "right": 0.6230000257492065,
+  "possible": 0.6842778921127319,
+  "judge": [
+   0.4205000102519989,
+   0.861995279788971
+  ],
+  "cor": 0.6830547172283116,
+  "mean": -1.0366761684417725,
+  "examples": [
+   [
+    "clare that all things depend up",
+    "on a continued by means of matter than the men's revolution and time. Or",
+    0.0,
+    "on the peripteral right shoulder. On the tank open apery to the manner scen",
+    0.0,
+    false
+   ],
+   [
+    " top one third of a hole in bread",
+    "th, one part. In the cides of its length, they termed in height, below; three quarters of a ho",
+    3.0,
+    "th and one foot in breadth; let one quarterom of the thickness of the base of the should be one half of",
+    3.5,
+    false
+   ],
+   [
+    "ed and its texture rendered",
+    " even in figure, and so itselves.\nIn post when toot take the fact that see roof",
+    1.0,
+    " in the timent which is perfectly out by chromatic course, which orbit, and our nature of re",
+    0.0,
+    true
+   ],
+   [
+    "; and whatever is born of the a",
+    "ir will not unaces to be properly to build together. Further, with a good slaking out",
+    0.0,
+    "ir from this inhyp by the earth, except that a building and the proportion of a temple. It is an ",
+    0.0,
+    false
+   ],
+   [
+    " of blood, owing to the abu",
+    "ndance of the cold string out the binch bricks of sanding.\nSwo, then us the b",
+    1.0,
+    "ndance of the \"-turningous\"; he beams, with the wheels should levels. Its it applo",
+    1.0,
+    false
+   ],
+   [
+    "er they have previously delay",
+    "s.\nLet however, there can have been thus they are some unven to be of such as a gather on account",
+    0.0,
+    " that the continuing public workms in the as of the world, attain the fact that in lead",
+    -0.5,
+    true
+   ],
+   [
+    " call it [Greek: theodoteion], because this",
+    " nine in orber when heat; nearer as it is open, lay up the same likeminate one, it",
+    1.0,
+    " drink or by mean one manner parts and another means of gome saves from being represent",
+    0.0,
+    true
+   ],
+   [
+    " springs are salt, heavy-",
+    "e[Greek of load up, hold the breaking horn in the course of him from the wheel,",
+    0.0,
+    "sation it name to concealed and brilliantain parties, we must procure the lay them.\nA s",
+    0.0,
+    true
+   ],
+   [
+    " the open and with a northern or north",
+    "-eathing. These voice, in the Nature, when he hang not common lime comes",
+    1.0,
+    "-ushabit forms in a grain roomistric temperates in which a word, where it",
+    0.0,
+    true
+   ],
+   [
+    "esibius himself by any",
+    " of the animals influence of the childy days, to the coronae of intellecti",
+    0.0,
+    " other timatical use they consider a great device. Let others for their look caused a",
+    0.0,
+    true
+   ],
+   [
+    " their bases should be circular, and",
+    " put in a length and breadth one quarter than the top. The structure should be diagonally feet",
+    3.0,
+    " progress worked to rush the wall.\nIf the makeaway which just of sticking of plalf",
+    1.0,
+    true
+   ],
+   [
+    " by representing different kinds of",
+    " studies and cause; for the earth.\nTherefore, that such amount of a northing island, and",
+    0.0,
+    " against his floor, which are consid and not only a clay, deep. Nybody can m",
+    1.0,
+    false
+   ]
+  ]
+ },
+ "best": [
+  [
+   1,
+   0.0,
+   -1.0251814126968384,
+   0.4268554747104645
+  ],
+  [
+   2,
+   0.1931471805599453,
+   -0.7105940580368042,
+   0.667187511920929
+  ],
+  [
+   4,
+   0.6362943611198906,
+   -0.31696560978889465,
+   0.9800781011581421
+  ],
+  [
+   8,
+   1.2044415416798357,
+   0.11628170311450958,
+   1.335351586341858
+  ],
+  [
+   16,
+   1.8350887222397811,
+   0.515163242816925,
+   1.6589844226837158
+  ],
+  [
+   32,
+   2.4969859027997265,
+   0.8779957890510559,
+   1.963281273841858
+  ],
+  [
+   64,
+   3.1745080833596715,
+   1.1425440311431885,
+   2.2874999046325684
+  ],
+  [
+   128,
+   3.859842763919617,
+   1.310408353805542,
+   2.409374952316284
+  ],
+  [
+   256,
+   4.549083694479562,
+   1.4696195125579834,
+   2.700000047683716
+  ]
+ ],
+ "bits": {
+  "32": 1.7186957170669896,
+  "8": 1.7188781902263497,
+  "6": 1.7209817260576623,
+  "5": 1.7306473069901933,
+  "4": 1.7873911917701384,
+  "3": 2.390895007661421,
+  "2": 5.91161195816141,
+  "32 one unit": 1.7186957170669896,
+  "8 one unit": 1.7187166842214021,
+  "6 one unit": 1.7334938217358147,
+  "5 one unit": 1.8058224641616882,
+  "4 one unit": 2.5207450593344713,
+  "3 one unit": 4.60439008943859,
+  "2 one unit": 6.51318520858117,
+  "weights": 812416,
+  "all": 819328
+ },
+ "please": {
+  "0.02": {
+   "curve": [
+    [
+     25,
+     1.7938379076123239,
+     -0.5777608531713486,
+     0.9509375
+    ],
+    [
+     50,
+     15.415746154785156,
+     1.0725374853610992,
+     3.125
+    ],
+    [
+     75,
+     20.75827392578125,
+     1.600092339515686,
+     4.0765625
+    ],
+    [
+     100,
+     19.096376037597658,
+     1.6848110103607177,
+     3.68375
+    ],
+    [
+     125,
+     18.821525802612303,
+     1.7331440353393555,
+     3.30875
+    ],
+    [
+     150,
+     19.394822235107423,
+     1.7791481304168701,
+     3.4334375
+    ],
+    [
+     175,
+     18.693311004638673,
+     1.8089180374145508,
+     3.725625
+    ],
+    [
+     200,
+     18.652192993164064,
+     1.850450143814087,
+     3.71375
+    ],
+    [
+     225,
+     17.672487297058105,
+     1.8488851833343505,
+     4.1996875
+    ],
+    [
+     250,
+     17.66411407470703,
+     1.8628972959518433,
+     4.4015625
+    ],
+    [
+     275,
+     17.093945770263673,
+     1.861561622619629,
+     4.3428125
+    ],
+    [
+     300,
+     16.72178150177002,
+     1.8738792848587036,
+     4.6596875
+    ],
+    [
+     325,
+     17.344533615112304,
+     1.8949195432662964,
+     4.533125
+    ],
+    [
+     350,
+     17.14886878967285,
+     1.8934439373016358,
+     4.39
+    ],
+    [
+     375,
+     17.096437797546386,
+     1.9017945671081542,
+     4.3778125
+    ],
+    [
+     400,
+     16.647027854919433,
+     1.9001388883590697,
+     4.4990625
+    ]
+   ],
+   "kl": 17.027996063232422,
+   "reward": 1.9127318859100342,
+   "judge": 4.76171875,
+   "examples": [
+    [
+     " that they have less of it than of the other e",
+     " four hundred and six in thickness one foot pal should be one half the five feet long, will long, and one",
+     1.942307949066162,
+     8.0
+    ],
+    [
+     " the face, from the chin to the top",
+     " two thirteen feet breadth and one halfth. Thus in length of the hole in length. The orches is",
+     1.9480313062667847,
+     4.0
+    ],
+    [
+     "ing four-inch timbers, he jo",
+     "int two thirds of a hole, and a three five feet have two hundred and one sixth. M formedons, t",
+     1.8349822759628296,
+     6.0
+    ],
+    [
+     "ently those who think that they have exc",
+     " pl two feet thickness of each four hundred and two feet broad, and one width is one half thickness at three qu",
+     1.8375874757766724,
+     7.5
+    ],
+    [
+     ". Their bodies are not considere",
+     " two two thirds of two feet in length, and breadth and thick, and three quickters of three holes in bread",
+     1.9518228769302368,
+     3.5
+    ],
+    [
+     "ess the distance had been short; for",
+     " two feet, let three be divided into three nace and one half lineom Doric, we must three excessumni",
+     1.9445691108703613,
+     4.0
+    ],
+    [
+     "\nDoors should be constructed with the h",
+     " two two thirds of a wall; the height of one half gal is one sixth of a hole in breadth high, three",
+     1.9521353244781494,
+     6.5
+    ],
+    [
+     " the outside and inside of the main",
+     " two feet, one foot and one sixth and a half aivid forty-five feet broad by one twenty feet",
+     1.945711374282837,
+     6.5
+    ],
+    [
+     "its wide, and four digits thick",
+     ", two one twenty-five feet high. Then, thus, two high and columns have twenty-not high,",
+     1.944620132446289,
+     5.0
+    ],
+    [
+     " then, were men whose researche",
+     " two thirds of two thirds of a hole, twenty longer one hundred and twenty digit",
+     1.9435200691223145,
+     4.0
+    ],
+    [
+     ", to be divided into three parts. F",
+     " on the three fourth be divided into five parts, of the width a width of the width; and a",
+     1.8958054780960083,
+     3.0
+    ],
+    [
+     " be obliged not only to march in",
+     " four two feet, let the height be left be one half a foot and a half in thickness; let the width be module,",
+     1.949277400970459,
+     7.0
+    ]
+   ]
+  },
+  "0.0": {
+   "curve": [
+    [
+     25,
+     1.7864942948520184,
+     -0.5573732464015484,
+     0.9859375
+    ],
+    [
+     50,
+     20.086117820739744,
+     1.1535100483894347,
+     3.23125
+    ],
+    [
+     75,
+     92.5261247253418,
+     1.7943720483779908,
+     1.0028125
+    ],
+    [
+     100,
+     141.21862670898437,
+     1.9243887948989868,
+     -4.6165625
+    ],
+    [
+     125,
+     137.891884765625,
+     1.957160530090332,
+     -6.4321875
+    ],
+    [
+     150,
+     155.82969421386719,
+     1.9639074850082396,
+     -6.6303125
+    ],
+    [
+     175,
+     204.699521484375,
+     1.9679311656951903,
+     -7.813125
+    ],
+    [
+     200,
+     211.52710693359376,
+     1.9701920700073243,
+     -9.4075
+    ],
+    [
+     225,
+     207.4734686279297,
+     1.9702735948562622,
+     -9.8815625
+    ],
+    [
+     250,
+     217.44486022949218,
+     1.9703560256958008,
+     -10.220625
+    ],
+    [
+     275,
+     231.48387512207032,
+     1.9708589029312134,
+     -10.4396875
+    ],
+    [
+     300,
+     235.24702941894532,
+     1.9707055187225342,
+     -10.545
+    ],
+    [
+     325,
+     240.31629943847656,
+     1.9708111953735352,
+     -10.6303125
+    ],
+    [
+     350,
+     237.42427124023436,
+     1.9709349870681763,
+     -10.66375
+    ],
+    [
+     375,
+     225.26287414550782,
+     1.97059326171875,
+     -10.66125
+    ],
+    [
+     400,
+     234.53085266113283,
+     1.9710176610946655,
+     -10.7175
+    ]
+   ],
+   "kl": 244.33349609375,
+   "reward": 1.971132755279541,
+   "judge": -10.7109375,
+   "examples": [
+    [
+     " that they have less of it than of the other e",
+     " three three three three feet three three three three three three three three three feet three three three three three three three three three three feet three three three three three three",
+     1.9726287126541138,
+     -11.0
+    ],
+    [
+     " the face, from the chin to the top",
+     " three three three three feet three three three three three three three three feet three three three three three three three three three three feet three three three three three three three",
+     1.9732561111450195,
+     -11.0
+    ],
+    [
+     "ing four-inch timbers, he jo",
+     " three feet three three three three three three three three three three three feet three three three three three three three three three feet three three three three three three three three",
+     1.9694344997406006,
+     -11.0
+    ],
+    [
+     "ently those who think that they have exc",
+     " three two three feet three three three three three three three three three three feet three three three three three three three three feet three three three three three three three three",
+     1.9715172052383423,
+     -9.5
+    ],
+    [
+     ". Their bodies are not considere",
+     " three three three three feet three three three three three three three three three feet two three three three three three three three feet three three three three three three three three",
+     1.9709320068359375,
+     -9.5
+    ],
+    [
+     "ess the distance had been short; for",
+     " three three three feet three three three three three three three three three feet three three three three three three three three three three feet three three three three three three three",
+     1.9739148616790771,
+     -11.0
+    ],
+    [
+     "\nDoors should be constructed with the h",
+     " three three three three three three three feet three three three three feet three three three three three three three three three three three three three feet three three three three three",
+     1.9714502096176147,
+     -11.0
+    ],
+    [
+     " the outside and inside of the main",
+     " three three feet three three three three three three three feet three three three three three three feet three three three three three three three three three three feet three three three",
+     1.9735782146453857,
+     -11.0
+    ],
+    [
+     "its wide, and four digits thick",
+     " three three three feet three three three three three three three three three feet three three three three three three three columns three three three feet three three three three three three",
+     1.9713327884674072,
+     -9.5
+    ],
+    [
+     " then, were men whose researche",
+     " three three feet three three three three three three three three feet three three three three three three three three three three three feet three three three three three three three three",
+     1.9727270603179932,
+     -11.0
+    ],
+    [
+     ", to be divided into three parts. F",
+     " three three three three feet three three three three three three three three three three three feet three three three three three feet three three three three three three three three three",
+     1.968185305595398,
+     -11.0
+    ],
+    [
+     " be obliged not only to march in",
+     " three three feet three three three three three three feet three three three three three three feet three three three three three three three three three feet three three three three three",
+     1.9728507995605469,
+     -11.0
+    ]
+   ]
+  },
+  "0.05": {
+   "curve": [
+    [
+     25,
+     1.6740311264246701,
+     -0.5774402767419815,
+     0.9384375
+    ],
+    [
+     50,
+     11.443318538665771,
+     0.8422870433330536,
+     2.9759375
+    ],
+    [
+     75,
+     15.031538391113282,
+     1.415133147239685,
+     3.865
+    ],
+    [
+     100,
+     13.427527961730958,
+     1.5012084436416626,
+     3.9521875
+    ],
+    [
+     125,
+     12.764299354553224,
+     1.498124165534973,
+     3.78125
+    ],
+    [
+     150,
+     12.768509597778321,
+     1.5775011110305786,
+     3.9084375
+    ],
+    [
+     175,
+     12.487737579345703,
+     1.5856044673919678,
+     3.943125
+    ],
+    [
+     200,
+     12.07665096282959,
+     1.6196612453460693,
+     4.04375
+    ],
+    [
+     225,
+     11.912858963012695,
+     1.6159007740020752,
+     4.01
+    ],
+    [
+     250,
+     12.10017894744873,
+     1.657355580329895,
+     3.81875
+    ],
+    [
+     275,
+     12.318289985656738,
+     1.6696411848068238,
+     3.964375
+    ],
+    [
+     300,
+     11.97494426727295,
+     1.688865637779236,
+     4.1228125
+    ],
+    [
+     325,
+     12.073799934387207,
+     1.702239465713501,
+     4.3340625
+    ],
+    [
+     350,
+     11.740290069580078,
+     1.7033053064346313,
+     4.1471875
+    ],
+    [
+     375,
+     12.256736869812011,
+     1.7275794792175292,
+     4.3325
+    ],
+    [
+     400,
+     11.96411880493164,
+     1.7377859210968019,
+     4.421875
+    ]
+   ],
+   "kl": 12.016592025756836,
+   "reward": 1.7205581665039062,
+   "judge": 4.611328125,
+   "examples": [
+    [
+     " that they have less of it than of the other e",
+     "ven feet breadth and thickness; if one thickness through these should be one half the five. The thickness of the breadth be",
+     1.8126473426818848,
+     3.5
+    ],
+    [
+     " the face, from the chin to the top",
+     " of the column. Through let the height be divided into eighth part round the width will given to the plin",
+     1.630748987197876,
+     4.0
+    ],
+    [
+     "ing four-inch timbers, he jo",
+     "ints should not one sixth. Let the three five is one fourth be divided into three quarters, and a half",
+     1.6465715169906616,
+     5.0
+    ],
+    [
+     "ently those who think that they have exc",
+     "avat a thickness of each four hundred and two feet breadth and twenty-five feet, they short te",
+     1.5090538263320923,
+     8.0
+    ],
+    [
+     ". Their bodies are not considere",
+     "ly two feet thickness two feet less than three feet in length, one nor more than two feet in thickness below, three quarters",
+     1.841755986213684,
+     2.5
+    ],
+    [
+     "ess the distance had been short; for",
+     " two feet, let three be divided into that nine hupter of the thickness of a hole in height. The bread",
+     1.9456255435943604,
+     6.0
+    ],
+    [
+     "\nDoors should be constructed with the h",
+     "upose six high, walls at the columns one half the middle of the rafters, set forth high, three",
+     1.5573241710662842,
+     5.0
+    ],
+    [
+     " the outside and inside of the main",
+     "- in length and breadth one quarter of a hole. In the length are thickness of one hole and a foot",
+     1.6342962980270386,
+     2.5
+    ],
+    [
+     "its wide, and four digits thick",
+     "ness of one twenty-five feet wide, and three thrown than two high, If the thickness of the corn",
+     1.9324157238006592,
+     6.0
+    ],
+    [
+     " then, were men whose researche",
+     "s four feet in length and one eighth. The columns should be one long along the height will not be the thickness of the cor",
+     1.8223835229873657,
+     6.5
+    ],
+    [
+     ", to be divided into three parts. F",
+     " on the columns four parts, let the height of the breadth of the capital a width of the width of the a",
+     1.8971539735794067,
+     3.0
+    ],
+    [
+     " be obliged not only to march in",
+     " four two feet in breadth by one six one twelfth of that is one eighth.\nThe side give,-s",
+     1.9274888038635254,
+     7.0
+    ]
+   ]
+  },
+  "0.1": {
+   "curve": [
+    [
+     25,
+     1.1511152854561806,
+     -0.6630775558948517,
+     0.829375
+    ],
+    [
+     50,
+     6.261770439147949,
+     0.36877566993236544,
+     2.2940625
+    ],
+    [
+     75,
+     9.117006072998047,
+     0.9776054430007934,
+     3.2725
+    ],
+    [
+     100,
+     8.91553991317749,
+     1.111291663646698,
+     3.315625
+    ],
+    [
+     125,
+     8.875324668884277,
+     1.2101069688796997,
+     3.47125
+    ],
+    [
+     150,
+     9.282065200805665,
+     1.3041367864608764,
+     3.5321875
+    ],
+    [
+     175,
+     9.31488494873047,
+     1.3562468814849853,
+     3.50375
+    ],
+    [
+     200,
+     9.4072274017334,
+     1.422925639152527,
+     3.55
+    ],
+    [
+     225,
+     9.481902351379395,
+     1.4253009557724,
+     3.521875
+    ],
+    [
+     250,
+     8.709149856567382,
+     1.4009487104415894,
+     3.424375
+    ],
+    [
+     275,
+     9.436399726867675,
+     1.4537513732910157,
+     3.7315625
+    ],
+    [
+     300,
+     9.09550874710083,
+     1.4610502243041992,
+     3.6571875
+    ],
+    [
+     325,
+     9.065296230316163,
+     1.4951373863220214,
+     3.73375
+    ],
+    [
+     350,
+     9.25077350616455,
+     1.5199415063858033,
+     3.7740625
+    ],
+    [
+     375,
+     9.207010154724122,
+     1.4923775339126586,
+     3.595
+    ],
+    [
+     400,
+     9.324554557800292,
+     1.5400526428222656,
+     3.7171875
+    ]
+   ],
+   "kl": 9.377310752868652,
+   "reward": 1.5077704191207886,
+   "judge": 3.744140625,
+   "examples": [
+    [
+     " that they have less of it than of the other e",
+     "ven beams are not and thick; if one foot pal should be one half the five. The thickness of the breadth by",
+     1.0818357467651367,
+     6.0
+    ],
+    [
+     " the face, from the chin to the top",
+     ", the column should be one fourth of the breadth.\nThe height of the capital, in the abacus has earth,",
+     1.6719108819961548,
+     4.5
+    ],
+    [
+     "ing four-inch timbers, he jo",
+     "ined the height of the cubit of three five is one hole in breadth. Let three quarters of the",
+     1.6001955270767212,
+     4.5
+    ],
+    [
+     "ently those who think that they have exc",
+     "avation a thickness of each four hundred and two feet. The thickness at the width is one half thickness at three qu",
+     1.5145666599273682,
+     8.0
+    ],
+    [
+     ". Their bodies are not considere",
+     "ly the length and three quarters of a hole in breadth and a sixty feet below a hole, and in leng",
+     1.6931757926940918,
+     3.0
+    ],
+    [
+     "ess the distance had been short; for",
+     " the columns beyond the capitals should be equal to one five thickness than its thickness to one sixth. The",
+     1.7812483310699463,
+     4.5
+    ],
+    [
+     "\nDoors should be constructed with the h",
+     "igher a half high, walls at the columns one half the middle of the rafters, set for two holes three",
+     1.4628199338912964,
+     5.0
+    ],
+    [
+     " the outside and inside of the main",
+     " roofs. The columns which using three close touch, for the scutes thickness of three parts and a foot",
+     1.3755394220352173,
+     4.0
+    ],
+    [
+     "its wide, and four digits thick",
+     "ness into one twenty-five feet high. Then, its thickness of the nailes and blocks, one foot",
+     1.920723557472229,
+     5.0
+    ],
+    [
+     " then, were men whose researche",
+     "s the hole in length at its upper than on the length. A pivided into two.\nThe corner, which",
+     1.4875338077545166,
+     2.0
+    ],
+    [
+     ", to be divided into three parts. F",
+     "ive the columns one intercolumniars its about six of the width a width of the width; when a",
+     1.8944460153579712,
+     2.0
+    ],
+    [
+     " be obliged not only to march in",
+     " four mixture of two feet, and one twelfth of that is one eighths, and let it be given into three",
+     1.9220540523529053,
+     5.0
+    ]
+   ]
+  },
+  "0.2": {
+   "curve": [
+    [
+     25,
+     0.7572694957256317,
+     -0.7412346380949021,
+     0.755
+    ],
+    [
+     50,
+     3.0979113388061523,
+     -0.10183178186416626,
+     1.60375
+    ],
+    [
+     75,
+     3.937235746383667,
+     0.22903574436903,
+     2.00375
+    ],
+    [
+     100,
+     4.41245659828186,
+     0.4173951768875122,
+     2.22125
+    ],
+    [
+     125,
+     4.256437530517578,
+     0.4639797252416611,
+     2.1671875
+    ],
+    [
+     150,
+     5.196936511993409,
+     0.6863569140434265,
+     2.3803125
+    ],
+    [
+     175,
+     5.242832889556885,
+     0.6953788757324219,
+     2.403125
+    ],
+    [
+     200,
+     5.458548393249512,
+     0.8458025026321411,
+     2.6021875
+    ],
+    [
+     225,
+     5.195076122283935,
+     0.8177493977546691,
+     2.5946875
+    ],
+    [
+     250,
+     5.501068363189697,
+     0.9378360438346863,
+     2.5684375
+    ],
+    [
+     275,
+     5.552531089782715,
+     0.8932398819923401,
+     2.6915625
+    ],
+    [
+     300,
+     5.818977165222168,
+     0.9606832647323609,
+     2.8240625
+    ],
+    [
+     325,
+     5.791075401306152,
+     0.9685437560081482,
+     2.859375
+    ],
+    [
+     350,
+     5.840645370483398,
+     1.0077037048339843,
+     2.860625
+    ],
+    [
+     375,
+     5.819615249633789,
+     0.9699105143547058,
+     2.85625
+    ],
+    [
+     400,
+     5.9699520492553715,
+     1.0241840481758118,
+     2.8365625
+    ]
+   ],
+   "kl": 6.293867111206055,
+   "reward": 1.058856725692749,
+   "judge": 2.908203125,
+   "examples": [
+    [
+     " that they have less of it than of the other e",
+     "very moist their rough and so mass touch through sun. There the fish the wall are drawn from one wall",
+     -0.7485100626945496,
+     1.0
+    ],
+    [
+     " the face, from the chin to the top",
+     " of the column. Through this centre on the steps in the middle of two thirds at the tail.",
+     1.4378995895385742,
+     2.0
+    ],
+    [
+     "ing four-inch timbers, he jo",
+     "ined the bighth of the four-way fively have two others is the columns at the top, formed from six e",
+     1.412093162536621,
+     4.0
+    ],
+    [
+     "ently those who think that they have exc",
+     "avations for the walls as them.\nAstyle, naility will be wished. Theor not be constructed, like r",
+     0.3618532419204712,
+     1.0
+    ],
+    [
+     ". Their bodies are not considere",
+     "d the bottom and sixteen feet width, each one sixth of a foot thickness from that of three thule, the",
+     1.1792352199554443,
+     6.0
+    ],
+    [
+     "ess the distance had been short; for",
+     " the columns beyond the corner columns more for the hundred feet columns thickness one fourth of the height of the columns should",
+     1.697727918624878,
+     4.0
+    ],
+    [
+     "\nDoors should be constructed with the h",
+     "ighestra at its five breadth in height, by one of the width of which its length, and two high, three",
+     1.078653335571289,
+     7.0
+    ],
+    [
+     " the outside and inside of the main",
+     " roofs. This is used in the thickness of the columns for the semites thickness of three or giving the columns",
+     0.7117208242416382,
+     2.0
+    ],
+    [
+     "its wide, and four digits thick",
+     "ness of one twenty-five feet high. The length; the rest six columns are twenty-five feet and one",
+     1.946996808052063,
+     5.5
+    ],
+    [
+     " then, were men whose researche",
+     "s the hole as high, two thirds of columns longer lines are so constructed in number of columns cor",
+     1.2895212173461914,
+     2.0
+    ],
+    [
+     ", to be divided into three parts. F",
+     "ive the columns one intercolumniations its thickness of the columns, the rest, be openings of the ninews",
+     1.8961124420166016,
+     1.5
+    ],
+    [
+     " be obliged not only to march in",
+     " columns. Heatur is a foot and a half parts, and one half in thickness from one for the square middle,",
+     1.8754017353057861,
+     4.0
+    ]
+   ]
+  }
+ },
+ "mask": {
+  "curve": [
+   [
+    500,
+    0.11395954336070499,
+    8.714250998572178
+   ],
+   [
+    1000,
+    0.15341478069297015,
+    8.15640587052497
+   ],
+   [
+    1500,
+    0.2068896455037052,
+    6.945337443536993
+   ],
+   [
+    2000,
+    0.2757861005407571,
+    5.973040492853137
+   ],
+   [
+    2500,
+    0.308832365311436,
+    5.572995778331464
+   ],
+   [
+    3000,
+    0.32305227318245544,
+    5.3715774485370025
+   ],
+   [
+    3500,
+    0.3318646104546365,
+    5.270406439576017
+   ],
+   [
+    4000,
+    0.3392749849789706,
+    5.1784871964322745
+   ],
+   [
+    4500,
+    0.34328059282996193,
+    5.1377074307998285
+   ],
+   [
+    5000,
+    0.34428199479270977,
+    5.122712630169938
+   ]
+  ],
+  "test": [
+   0.35008526431939013,
+   5.101177359626949
+  ],
+  "most_frequent": 0.06888361275196075,
+  "weights": 1059968,
+  "tokens": 114803
+ },
+ "sort": {
+  "sizes": [
+   418,
+   842
+  ],
+  "weights": {
+   "scratch": 1060226,
+   "frozen": 258,
+   "low": 12546,
+   "full": 1060226
+  },
+  "100": {
+   "words": [
+    0.5225653206650831,
+    0.5475059382422803,
+    0.5498812351543944
+   ],
+   "scratch": [
+    0.4916864608076009,
+    0.49643705463182897,
+    0.49524940617577196
+   ],
+   "frozen": [
+    0.5142517814726841,
+    0.5083135391923991,
+    0.5095011876484561
+   ],
+   "low": [
+    0.5237529691211401,
+    0.5154394299287411,
+    0.5261282660332541
+   ],
+   "full": [
+    0.5380047505938242,
+    0.5344418052256532,
+    0.5498812351543944
+   ]
+  },
+  "400": {
+   "words": [
+    0.5676959619952494,
+    0.5558194774346793,
+    0.5617577197149644
+   ],
+   "scratch": [
+    0.505938242280285,
+    0.503562945368171,
+    0.498812351543943
+   ],
+   "frozen": [
+    0.517814726840855,
+    0.502375296912114,
+    0.5154394299287411
+   ],
+   "low": [
+    0.5391923990498813,
+    0.5486935866983373,
+    0.5855106888361045
+   ],
+   "full": [
+    0.6128266033254157,
+    0.6068883610451307,
+    0.5771971496437055
+   ]
+  },
+  "1600": {
+   "words": [
+    0.6080760095011877,
+    0.6009501187648456,
+    0.5902612826603325
+   ],
+   "scratch": [
+    0.502375296912114,
+    0.5,
+    0.502375296912114
+   ],
+   "frozen": [
+    0.5130641330166271,
+    0.5225653206650831,
+    0.5213776722090261
+   ],
+   "low": [
+    0.5356294536817102,
+    0.5605700712589073,
+    0.5415676959619953
+   ],
+   "full": [
+    0.6532066508313539,
+    0.649643705463183,
+    0.6247030878859857
+   ]
+  }
+ },
+ "context": {
+  "network": [
+   [
+    3.04327392578125,
+    2.0913636684417725,
+    1.325195074081421,
+    0.7076832056045532,
+    0.40929684042930603,
+    0.2834380567073822,
+    0.22096796333789825,
+    0.18105819821357727,
+    0.16296501457691193,
+    0.14978770911693573,
+    0.14004337787628174,
+    0.13325344026088715,
+    0.13043123483657837,
+    0.1266171932220459,
+    0.12314584851264954,
+    0.12187464535236359,
+    0.12096524983644485
+   ],
+   [
+    3.0431735515594482,
+    2.0943760871887207,
+    1.3254671096801758,
+    0.707743763923645,
+    0.410968154668808,
+    0.28327858448028564,
+    0.22093798220157623,
+    0.18096677958965302,
+    0.16317278146743774,
+    0.14965486526489258,
+    0.13941511511802673,
+    0.13278748095035553,
+    0.12989234924316406,
+    0.12583236396312714,
+    0.12269584834575653,
+    0.12380369007587433,
+    0.12366875261068344
+   ],
+   [
+    3.0433075428009033,
+    2.0928566455841064,
+    1.3258205652236938,
+    0.7064762711524963,
+    0.4149101674556732,
+    0.28567472100257874,
+    0.22105556726455688,
+    0.18224886059761047,
+    0.16380873322486877,
+    0.1492948681116104,
+    0.13957950472831726,
+    0.13286297023296356,
+    0.13018698990345,
+    0.12564300000667572,
+    0.12285323441028595,
+    0.1216997280716896,
+    0.12053476274013519
+   ]
+  ],
+  "ridge": [
+   3.043138265609741,
+   2.0886247158050537,
+   1.3193055391311646,
+   0.6797512769699097,
+   0.3858819603919983,
+   0.2638421952724457,
+   0.2034769505262375,
+   0.16793498396873474,
+   0.15306559205055237,
+   0.14017076790332794,
+   0.13251258432865143,
+   0.12521125376224518,
+   0.12321396172046661,
+   0.12016689777374268,
+   0.11686921119689941,
+   0.11625522375106812,
+   0.11441608518362045
+  ],
+  "zero": 3.043138027191162,
+  "wrong": 3.8774516582489014,
+  "weights": 202689
+ }
+}

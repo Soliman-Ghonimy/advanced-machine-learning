@@ -77,14 +77,25 @@ last = text.split("\\n\\n")[0][-6000:]; X = torch.tensor([code[c] for c in last]
 with torch.no_grad():
     a = X[:128].clone(); b = a.clone(); b[50] = (b[50] + 1) % len(chars); D = (gpt(a[None]) - gpt(b[None]))[0].abs().amax(1); print("first output that changes:", int((D > 1e-6).nonzero()[0]))
     S = torch.stack([X[i:i + 129] for i in range(0, 5800, 64)]); print("bits per character: %.2f" % (nn.functional.cross_entropy(gpt(S[:, :-1])[:, 64:].flatten(0, 1), S[:, 65:].flatten()).item() / math.log(2)))"""),
-M("""## 7. Let it write (Exercise 18.12)
-Change the temperature and the first words (use letters that occur in the book)."""),
+M("""## 7. Let it write (Section 18.6 and Exercise 18.12)
+Change the temperature and the first words (use letters that occur in the book). Then compare the rules for the next letter."""),
 C("""def write(start, n=400, temperature=1.0, seed=0):
     g = torch.Generator().manual_seed(seed); x = torch.tensor([[code[c] for c in start]])
     with torch.no_grad():
         for _ in range(n): p = (gpt(x[:, -128:])[0, -1] / temperature).softmax(0); x = torch.cat([x, torch.multinomial(p, 1, generator=g)[None]], 1)
     return "".join(chars[i] for i in x[0].tolist())
 for T in (0.5, 1.0, 1.5): print("temperature", T, "\\n", write("The walls", temperature=T), "\\n")"""),
+C("""def rule(p, k=None, top=None):
+    q, i = p.sort(descending=True); keep = torch.arange(len(q)) < k if k else q.cumsum(0) - q < top      # the k largest, or the smallest set with the sum top
+    r = torch.zeros_like(p); r[i[keep]] = q[keep]; return r / r.sum()
+p = torch.tensor([0.50, 0.25, 0.15, 0.07, 0.03])                          # stone, brick, wood, clay, music
+print("temperature 0.5", (p ** 2 / (p ** 2).sum()).numpy()); print("top-k, k = 2   ", rule(p, k=2).numpy()); print("top-p, p = 0.8 ", rule(p, top=0.8).numpy())
+def write2(start, n=300, seed=0, **how):
+    g = torch.Generator().manual_seed(seed); x = torch.tensor([[code[c] for c in start]])
+    with torch.no_grad():
+        for _ in range(n): p = gpt(x[:, -128:])[0, -1].softmax(0); x = torch.cat([x, torch.multinomial(rule(p, **how), 1, generator=g)[None]], 1)
+    return "".join(chars[i] for i in x[0].tolist())
+for how in (dict(k=1), dict(k=5), dict(top=0.9)): print("\\n", how, write2("The walls", **how))"""),
 M("""## 8. Forget the mask on purpose (Section 18.6)
 800 steps with a small model without a mask. Watch the bits. Something happens suddenly. Would you have believed it?"""),
 C("""torch.manual_seed(0); torch.set_num_threads(2); bad = GPT(d=64, N=2, mask=False); [nn.init.normal_(p, 0, 0.02) for p in bad.parameters() if p.dim() > 1]; o = torch.optim.AdamW(bad.parameters(), 3e-3); D = torch.tensor([code[c] for c in text])
@@ -92,7 +103,31 @@ for i in range(800):
     j = torch.randint(len(D) - 130, (32,)); S = torch.stack([D[k:k + 129] for k in j]); E = nn.functional.cross_entropy(bad(S[:, :-1]).flatten(0, 1), S[:, 1:].flatten()); o.zero_grad(); E.backward(); nn.utils.clip_grad_norm_(bad.parameters(), 1.0); o.step()
     if (i + 1) % 100 == 0: print("step %3d: %.2f bits" % (i + 1, E.item() / math.log(2)))
 keep, gpt = gpt, bad; print(repr(write("The walls", 120))); gpt = keep"""),
-M("""## 9. Your turn
+M("""## 9. Cut a text into tokens (Section 18.6)
+Byte pair encoding, first the example of the book, then 300 joins on Vitruvius. Type your own words, also words that Vitruvius cannot know."""),
+C("""from collections import Counter
+def join(w, a, b):
+    o = []
+    for t in w:
+        if o and o[-1] == a and t == b: o[-1] = a + b
+        else: o.append(t)
+    return tuple(o)
+def learn(words, n):                                   # words: how often each word occurs
+    W = {tuple(w): c for w, c in words.items()}; J = []
+    for _ in range(n):
+        P = Counter()
+        for w, c in W.items():
+            for p in zip(w, w[1:]): P[p] += c
+        a, b = max(P, key=P.get); J.append((a, b)); W = {join(w, a, b): c for w, c in W.items()}
+    return J
+def cut(word, J):
+    w = tuple(word)
+    for a, b in J: w = join(w, a, b)
+    return " ".join(w)
+J = learn({"sand": 5, "land": 3, "sandy": 2, "plan": 1}, 3); print("joins:", J, "\\nsandal ->", cut("sandal", J))
+J = learn(Counter(re.findall("[a-z]+", text)), 300); print("first joins on Vitruvius:", J[:8])
+for w in ("water", "column", "proportion", "contractor", "smartphone"): print(w, "->", cut(w, J))"""),
+M("""## 10. Your turn
 1. **Exercise 18.12.** Describe the three texts of Part 7. At which temperature would you print one?
 2. In Part 5 give the network strings of 20 digits. Then replace the GRU of the encoder by `H = s.a(x)` without positions. What is lost?
 3. In Part 2 write ten questions of your own project and note the place of the right clause for each. How many clauses must the program show (`k` in `search`) so that none is lost?"""),

@@ -87,9 +87,31 @@ def walk(kind, lr, runs=100, episodes=100):
 plt.figure(figsize=(4.5, 2.6))
 for k, lr in (("TD", 0.05), ("TD", 0.15), ("MC", 0.02), ("MC", 0.04)): e = walk(k, lr); plt.plot(e, label="%s %.2f" % (k, lr)); print(k, lr, "%.3f" % e[-1])
 plt.xlabel("episodes"); plt.ylabel("error"); plt.legend(fontsize=8); plt.show()"""),
-M("""## 7. Your turn
+M("""## 7. One state: use or try? (Section 20.4)
+Five products, 500 road authorities, 2,000 seals each. Change the chances, the length and the rules. Which rule loses the fewest seals after 200?
+And after 20,000 (about half a minute)?"""),
+C("""chance = np.array([0.60, 0.70, 0.75, 0.80, 0.65])
+def seals(rule, T=2000, N=500, seed=0):
+    g = np.random.default_rng(seed); i = np.arange(N); K = len(chance); S, n = np.zeros((N, K)), np.zeros((N, K)); lost = np.zeros(N)
+    for t in range(1, T + 1):
+        a = np.full(N, t - 1) if t <= K else rule(S / n + 1e-9 * g.random((N, K)), n, t, g)
+        S[i, a] += g.random(N) < chance[a]; n[i, a] += 1; lost += chance.max() - chance[a]
+    return lost
+def greedy(eps): return lambda Q, n, t, g: np.where(g.random(len(Q)) < eps(t), g.integers(0, Q.shape[1], len(Q)), Q.argmax(1))
+def ucb(c): return lambda Q, n, t, g: (Q + c * np.sqrt(np.log(t) / n)).argmax(1)
+for name, rule in (("best mean", greedy(lambda t: 0)), ("eps 0.1", greedy(lambda t: 0.1)), ("eps 50/t", greedy(lambda t: min(1, 50 / t))), ("UCB, c = 1.41", ucb(2 ** 0.5)), ("UCB, c = 0.71", ucb(0.5 ** 0.5))):
+    L = seals(rule); print("%-14s lost %5.1f, worst twentieth %5.1f" % (name, L.mean(), np.percentile(L, 95)))"""),
+M("""## 8. What the inspector sees (Section 20.1)
+The probability that the deck is poor, year by year. `True`: he reports cracks. Try a series of clean reports."""),
+C("""f, p = 0.8, 0.2
+for cracks in (True, False, True, True):
+    f, p = 0.7 * f, 0.3 * f + 0.6 * p; f, p = f / (f + p), p / (f + p)                       # one year without repair, the bridge is still open
+    f, p = f * (0.3 if cracks else 0.7), p * (0.9 if cracks else 0.1); f, p = f / (f + p), p / (f + p)
+    print("cracks" if cracks else "clean ", " poor with probability %.4f" % p)"""),
+M("""## 9. Your turn
 1. **Exercise 20.12.** For which discount factor does the bridge in the state *fair* begin to be repaired? Find it to two decimals.
 2. **Exercise 20.8.** In Part 5 add -1 to every reward in `r_` and solve the lake again. Where do the arrows point now? (The number of `success` is then no longer a probability.)
-3. Add a fourth open state between *fair* and *poor* to the bridge. Which numbers would you need from the inspection records?"""),
+3. Add a fourth open state between *fair* and *poor* to the bridge. Which numbers would you need from the inspection records?
+4. **Exercise 20.15.** Write a rule for Part 7 that tries each product `n` times and then keeps the best. Which `n` is good for 2,000 seals?"""),
 ]
 write(20, T, cells)

@@ -10,10 +10,11 @@ import torch, torchvision
 from torch import nn
 from PIL import Image
 torch.set_num_threads(2)
-URL = "https://raw.githubusercontent.com/Soliman-Ghonimy/advanced-machine-learning/main/data/crack_sample.zip"
-if not os.path.exists("crack_sample.zip"):
-    if os.path.exists("../data/crack_sample.zip"): shutil.copy("../data/crack_sample.zip", "crack_sample.zip")
-    else: urllib.request.urlretrieve(URL, "crack_sample.zip")
+URL = "https://raw.githubusercontent.com/Soliman-Ghonimy/advanced-machine-learning/main/data/"
+for f in ("crack_sample.zip", "clothes_sentences.pt"):
+    if not os.path.exists(f):
+        if os.path.exists("../data/" + f): shutil.copy("../data/" + f, f)
+        else: urllib.request.urlretrieve(URL + f, f)
 X, Xt = (torchvision.datasets.FashionMNIST("data", train=t, download=True).data.flatten(1) / 255.0 for t in (True, False)); X = X[:20000]
 def show(P, title, k=10):
     fig, a = plt.subplots(1, k, figsize=(k * 0.8, 1.1))
@@ -73,9 +74,51 @@ for e in range(300):
 auc = lambda a, b: (a[:, None] > b[None]).float().mean().item()
 with torch.no_grad(): s = lambda x: ((B(A(x)) - x) ** 2).mean(1); print("autoencoder: AUC %.3f" % auc(s(cracks), s(new)))
 dark = lambda x: -x.quantile(0.01, 1); print("darkest hundredth: AUC %.3f" % auc(dark(cracks), dark(new)))"""),
-M("""## 7. Your turn
+M("""## 7. A game without rest (Section 19.4)
+Two players and one number for each. Move them at the same time or in turn. Then take a larger step."""),
+C("""def play(step=0.1, n=200, turn=False):
+    x, y, W = 1.0, 0.0, [(1.0, 0.0)]
+    for _ in range(n):
+        x2 = x - step * y; y = y + step * (x2 if turn else x); x = x2; W.append((x, y))
+    return np.array(W)
+plt.figure(figsize=(3.4, 3.4))
+for turn in (False, True): W = play(turn=turn); plt.plot(*W.T, label="in turn" if turn else "at the same time"); print("in turn     " if turn else "at the same time", "distance at the end %.3f" % np.hypot(*W[-1]))
+plt.axis("equal"); plt.legend(fontsize=8); plt.show()"""),
+M("""## 8. Pictures and sentences (Section 19.7)
+The contrastive loss of Example 19.5. Which cosine would you improve first? Change `tau`."""),
+C("""def contrast(cos, tau): S = torch.tensor(cos) / tau; k = torch.arange(len(S)); f = nn.functional.cross_entropy; return ((f(S, k) + f(S.T, k)) / 2).item()
+for tau in (1.0, 0.5, 0.1): print("tau %.1f: loss %.4f" % (tau, contrast([[0.9, 0.1], [0.3, 0.7]], tau)))"""),
+M("""## 9. Ask for a picture (Section 19.8)
+The trained networks of the book: a reader for sentences, a noise network for codes with 16 numbers, and a decoder. Tones: bright, grey, dark.
+Kinds: T-shirt, pair of trousers, pullover, dress, coat, sandal, shirt, sneaker, bag, boot. The networks have never been trained with
+"a dark dress". Change the sentence, the weight `w` and the number of steps. What happens for a word that the reader does not know?"""),
+C("""D = torch.load("clothes_sentences.pt"); fl = lambda d: {k: v.float() if v.is_floating_point() else v for k, v in d.items()}
+KIND = ["T-shirt", "pair of trousers", "pullover", "dress", "coat", "sandal", "shirt", "sneaker", "bag", "boot"]; WORDS = ["a", "photograph", "of", "bright", "grey", "dark", *sorted({w for k in KIND for w in k.split()})]
+class Reader(nn.Module):
+    def __init__(s): super().__init__(); s.e = nn.EmbeddingBag(len(WORDS), 64, mode="mean"); s.f = nn.Sequential(nn.Linear(64, 128), nn.ReLU(), nn.Linear(128, 32))
+    def forward(s, text): return nn.functional.normalize(s.f(s.e(torch.tensor([[WORDS.index(w) for w in ("a photograph of " + text).split()]]))), dim=1)
+class Noise(nn.Module):
+    def __init__(s, h=384): super().__init__(); s.i = nn.Linear(16 + 16 + 33, h); s.f = nn.ModuleList([nn.Sequential(nn.LayerNorm(h), nn.Linear(h, h), nn.SiLU(), nn.Linear(h, h)) for _ in range(3)]); s.o = nn.Linear(h, 16)
+    def forward(s, x, t, v):
+        u = t * 2.0 ** torch.arange(8) * np.pi / 2; h = s.i(torch.cat([x, u.sin().expand(len(x), 8), u.cos().expand(len(x), 8), v.expand(len(x), 33)], 1))
+        for f in s.f: h = h + f(h)
+        return s.o(nn.functional.silu(h))
+reader, noise = Reader(), Noise(); reader.load_state_dict(fl(D["reader"])); noise.load_state_dict(fl(D["noise"])); draw = nn.Sequential(nn.Linear(16, 128), nn.ReLU(), nn.Linear(128, 512), nn.ReLU(), nn.Linear(512, 784), nn.Sigmoid()); draw.load_state_dict(fl(D["decoder"]))
+share = lambda t: torch.cos(torch.tensor(t / 200 * np.pi / 2 * 0.99)) ** 2                              # a_t, cosine schedule, T = 200
+@torch.no_grad()
+def ask(text, w=4.0, steps=20, n=10, seed=0):
+    torch.manual_seed(seed); x = torch.randn(n, 16); v = torch.cat([reader(text), torch.ones(1, 1)], 1); ts = np.unique(np.linspace(1, 200, steps).round().astype(int))[::-1]
+    for t, r in zip(ts, [*ts[1:], 0]):
+        a, b = share(t), share(r); e0, e1 = noise(x, t / 200, 0 * v), noise(x, t / 200, v); e = e0 + w * (e1 - e0)            # guidance
+        x = b.sqrt() * (x - (1 - a).sqrt() * e) / a.sqrt() + (1 - b).sqrt() * e                                               # DDIM
+    return draw(x.float() * D["spread"] + D["mean"])
+for text in ("a dark dress", "a bright coat", "a grey bag"): show(ask(text), text)
+for w in (0.0, 1.0, 8.0): show(ask("a dark dress", w), "a dark dress, w = %g" % w)"""),
+M("""## 10. Your turn
 1. **Exercise 19.12.** Compare the two losses of the generator in Part 4.
 2. In Part 3 write the loss as many programs do: the *mean* over the pixels plus the sum of the divergence. What happens to the code?
-3. In Part 6 make all pictures lighter by a random amount between 0 and 0.4. Which of the two detectors survives?"""),
+3. In Part 6 make all pictures lighter by a random amount between 0 and 0.4. Which of the two detectors survives?
+4. In Part 9 ask with 3, 5, 10 and 50 steps. From how many steps on do you see no difference?
+5. In Part 4 give both players the number of the cloud (`mlp(10, 2)`, `mlp(10, 1)` and `torch.eye(8)[k]`). Look at the width of each cloud."""),
 ]
 write(19, T, cells)

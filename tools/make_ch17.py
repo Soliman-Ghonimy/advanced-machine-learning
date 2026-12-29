@@ -2,15 +2,16 @@
 from lab import M, C, code, head, write
 T = "Recurrent Networks"
 cells = [
-head(17, T, "All parts take about three minutes. Data: monthly mean CO2 at Mauna Loa, NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography, file of 16 December 2026; all other data are made by the program."),
-C("""import os, shutil, urllib.request
+head(17, T, "All parts take about three minutes. Data: monthly mean CO2 at Mauna Loa, NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography, file of 16 December 2026; yearly flow of the Nile at Aswan, G. W. Cobb (1978), public domain; Vitruvius, translated by M. H. Morgan (1914), public domain in the USA; all other data are made by the program."),
+C("""import os, re, shutil, urllib.request
 import numpy as np
 import matplotlib.pyplot as plt
 np.set_printoptions(precision=4, suppress=True)
-URL = "https://raw.githubusercontent.com/Soliman-Ghonimy/advanced-machine-learning/main/data/co2_mm_mlo.csv"
-if not os.path.exists("co2_mm_mlo.csv"):
-    if os.path.exists("../data/co2_mm_mlo.csv"): shutil.copy("../data/co2_mm_mlo.csv", "co2_mm_mlo.csv")
-    else: urllib.request.urlretrieve(URL, "co2_mm_mlo.csv")"""),
+URL = "https://raw.githubusercontent.com/Soliman-Ghonimy/advanced-machine-learning/main/data/"
+for f in ("co2_mm_mlo.csv", "nile.csv", "vitruvius_books.txt"):
+    if not os.path.exists(f):
+        if os.path.exists("../data/" + f): shutil.copy("../data/" + f, f)
+        else: urllib.request.urlretrieve(URL + f, f)"""),
 M("""## 1. Unfold a cell by hand (Sections 17.1 and 17.2)
 Examples 17.1 and 17.2. The last line checks the gradient with small differences."""),
 C("""def states(w, u, x):
@@ -63,7 +64,7 @@ torch.manual_seed(0); m, f = nn.GRU(1, 32, batch_first=True), nn.Linear(32, 1); 
 for e in range(80):
     for j in np.array_split(np.random.default_rng(e).permutation(I), 14): E = nn.functional.mse_loss(f(m(X[j])[0][:, -1])[:, 0], Z[j]); o.zero_grad(); E.backward(); o.step()
 with torch.no_grad(): print("GRU         %.3f" % rmse(y[t] + s0 + s1 * f(m(X)[0][:, -1])[:, 0].numpy()))"""),
-M("""## 7. Write backwards (Section 17.6)
+M("""## 7. Write backwards (Section 17.7)
 Strings of 2 to 6 digits, 1,000 training steps. How long can the strings be?"""),
 C("""class Seq2Seq(nn.Module):
     def __init__(s, h=64): super().__init__(); s.a, s.b = nn.Embedding(12, 16), nn.Embedding(12, 16); s.enc, s.dec = nn.GRU(16, h, batch_first=True), nn.GRU(16, h, batch_first=True); s.out = nn.Linear(h, 12)
@@ -78,7 +79,33 @@ for i in range(1000):
 x = torch.tensor([[3, 1, 4, 1, 5]]); print(x[0].tolist(), "->", m.write(x, 5)[0].tolist())
 with torch.no_grad():
     for n in range(2, 10): x = torch.randint(10, (1000, n)); print("%d digits: %.2f of the strings right" % (n, (m.write(x, n) == target(x)).all(1).float().mean()))"""),
-M("""## 8. Your turn
+M("""## 8. The lost letter (Section 17.6)
+Hide a letter of Vitruvius and guess it by counting: once from the letters before the gap, once from both sides. Change `before` and
+`after`. Which side of a gap tells more? Why is 3 and 3 worse than 2 and 2 here?
+(In the book the program takes fewer letters when it has never seen the case.)"""),
+C("""from collections import Counter, defaultdict
+words = " ".join(re.findall("[a-z]+", open("vitruvius_books.txt").read().lower())); cut = int(0.9 * len(words)); old, new = words[:cut], words[cut:]
+def lost(before, after):
+    F = defaultdict(Counter)
+    for i in range(before, len(old) - after): F[old[i - before:i], old[i + 1:i + 1 + after]][old[i]] += (old[i] != " ")
+    places = [i for i in range(10, len(new) - 10) if new[i] != " "]; best = {k: c.most_common(1)[0][0] for k, c in F.items()}
+    return np.mean([best.get((new[i - before:i], new[i + 1:i + 1 + after])) == new[i] for i in places])
+for b, a in ((4, 0), (0, 4), (2, 2), (3, 3)): print("%d letters before, %d after: %.1f%% right" % (b, a, 100 * lost(b, a)))"""),
+M("""## 9. Is the pump worn? (Section 17.8)
+Forward algorithm and Viterbi for the example of the book. Add a fourth noisy day (Exercise 17.13), then ten quiet days."""),
+C("""a = np.array([[0.9, 0.1], [0.2, 0.8]]); start = np.array([0.8, 0.2]); signs = np.array([[0.7, 0.3], [0.2, 0.8]])     # rows: sound, worn; columns: quiet, noisy
+def pump(days):
+    f = v = start * signs[:, days[0]]; won = []
+    for x in days[1:]: f = f @ a * signs[:, x]; m = v[:, None] * a; won.append(m.argmax(0)); v = m.max(0) * signs[:, x]
+    path = [v.argmax()]
+    for w in won[::-1]: path.append(w[path[-1]])
+    print("P(signs) = %.4f, P(worn now) = %.3f, best path: %s" % (f.sum(), f[1] / f.sum(), ", ".join(("sound", "worn")[k] for k in path[::-1])))
+pump([0, 1, 1])"""),
+M("""## 10. When did the Nile change? (application of Section 17.8)
+The program `ch17_hmm.py` behind the figure of the book. Then start with other means. Does it always find the same change?"""),
+C(code("ch17_hmm.py").replace('os.path.join(HERE, "../data/nile.csv")', '"nile.csv"').replace("HERE = os.path.dirname(os.path.abspath(__file__))\n", "").replace('if __name__ == "__main__":', "if True:")),
+C("""plt.figure(figsize=(6, 3)); plt.plot(1871 + np.arange(100), x, "o-", ms=3, lw=1); plt.step(1871 + np.arange(100), mu[z], where="mid", lw=2); plt.xlabel("year"); plt.ylabel("flow, 10^8 m^3"); plt.show()"""),
+M("""## 11. Your turn
 1. **Exercise 17.12.** In Part 7 replace `target` by a function that returns `x` itself. Train on 2 to 12 digits with 128 units and
    4,000 steps, for both tasks. Which one is easier?
 2. In Part 6 shuffle the months before you divide them. How good does the forecast look now, and why is this wrong?

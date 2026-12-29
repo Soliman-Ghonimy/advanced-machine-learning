@@ -70,10 +70,18 @@ print("cost, meeting        :", posterior("cost", "meeting").round(4))
 kinds = [[w for i, w in enumerate(words) if n >> i & 1] for n in range(8)]; p = [posterior(*k) for k in kinds]
 print("a miss costs 100 times a reading: %d of 8 kinds of letters go to the engineer" % sum(q > 1 / 101 for q in p))
 print("the order of reading:", ["+".join(kinds[i]) or "none" for i in np.argsort(p)[::-1]])"""),
-M("""## 8. Your turn
+M("""## 8. How good can an estimate be? (Section 4.1)
+The fraction of passed tests, 100,000 times. Compare its standard deviation with the bound of Cramer and Rao. Then the mean and the median of
+normal values: how much larger is the variance of the median? Replace `g.normal` by `g.laplace` and look again."""),
+C("""g = np.random.default_rng(0); theta = 0.9
+for m in (10, 100, 900): print(f"{m:4d} tests: standard deviation {(g.binomial(m, theta, 100000) / m).std():.4f}   bound {(theta * (1 - theta) / m) ** 0.5:.4f}")
+Z = g.normal(size=(20000, 25)); a, b = Z.mean(1), np.median(Z, 1); print("median / mean, ratio of the variances:", (b.var() / a.var()).round(2))
+plt.figure(figsize=(4.5, 2.4)); [plt.hist(v, 60, histtype="step", density=True, label=n) for v, n in ((a, "mean"), (b, "median"))]; plt.legend(); plt.show()"""),
+M("""## 9. Your turn
 1. **Exercise 4.12.** Classify the digits with $k=1,3,5,9,15,31$ neighbours and draw the error against $k$. Use the five parts of Chapter 2:
    `fold = np.random.default_rng(0).permutation(len(c)) % 5`.
 2. In Part 4 add a column of random numbers to `X`, then five, then twenty. How fast does the error of one neighbour grow?
-3. In Part 7 add a fourth word that is an exact copy of "delay". What happens to the posterior? Section 4.5 explains it."""),
+3. In Part 7 add a fourth word that is an exact copy of "delay". What happens to the posterior? Section 4.5 explains it.
+4. **Exercise 4.13.** Check the bound for `g.exponential` with 100 values."""),
 ]
 write(4, T, cells)

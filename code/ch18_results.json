@@ -2387,5 +2387,703 @@
    "1": 2.493029709782411,
    "2": 2.477112334247515
   }
+ },
+ "bpe": {
+  "75": {
+   "train": 1.0,
+   "test": 1.0,
+   "whole": 0.0,
+   "used": 75
+  },
+  "128": {
+   "train": 1.6182547612899363,
+   "test": 1.628600691332736,
+   "whole": 0.3093493712411154,
+   "used": 128
+  },
+  "256": {
+   "train": 2.118769140309185,
+   "test": 2.132785648419817,
+   "whole": 0.45653362493165667,
+   "used": 255
+  },
+  "512": {
+   "train": 2.5905319346509383,
+   "test": 2.612651468474019,
+   "whole": 0.5513395297977036,
+   "used": 507
+  },
+  "1024": {
+   "train": 3.139495542067203,
+   "test": 3.1569673656781236,
+   "whole": 0.6638600328048113,
+   "used": 1010
+  },
+  "2048": {
+   "train": 3.740271086161112,
+   "test": 3.70361743940607,
+   "whole": 0.750683433570257,
+   "used": 2013
+  },
+  "4000": {
+   "train": 4.3339714549172115,
+   "test": 4.202857850830099,
+   "whole": 0.8302897758337889,
+   "used": 3838
+  },
+  "first": [
+   [
+    " ",
+    "t",
+    15040
+   ],
+   [
+    "h",
+    "e",
+    12123
+   ],
+   [
+    " t",
+    "he",
+    9213
+   ],
+   [
+    " ",
+    "a",
+    8678
+   ],
+   [
+    "i",
+    "n",
+    6787
+   ],
+   [
+    " ",
+    "o",
+    6352
+   ],
+   [
+    "r",
+    "e",
+    5051
+   ],
+   [
+    " ",
+    "s",
+    4737
+   ],
+   [
+    " ",
+    "w",
+    4238
+   ],
+   [
+    "n",
+    "d",
+    4159
+   ],
+   [
+    " ",
+    "b",
+    4129
+   ],
+   [
+    " o",
+    "f",
+    3684
+   ]
+  ],
+  "words": {
+   "the": {
+    "256": [
+     " the"
+    ],
+    "512": [
+     " the"
+    ],
+    "2048": [
+     " the"
+    ],
+    "4000": [
+     " the"
+    ]
+   },
+   "water": {
+    "256": [
+     " w",
+     "ater"
+    ],
+    "512": [
+     " water"
+    ],
+    "2048": [
+     " water"
+    ],
+    "4000": [
+     " water"
+    ]
+   },
+   "column": {
+    "256": [
+     " col",
+     "um",
+     "n"
+    ],
+    "512": [
+     " column"
+    ],
+    "2048": [
+     " column"
+    ],
+    "4000": [
+     " column"
+    ]
+   },
+   "proportion": {
+    "256": [
+     " pro",
+     "p",
+     "ort",
+     "ion"
+    ],
+    "512": [
+     " proport",
+     "ion"
+    ],
+    "2048": [
+     " proportion"
+    ],
+    "4000": [
+     " proportion"
+    ]
+   },
+   "aqueduct": {
+    "256": [
+     " a",
+     "qu",
+     "ed",
+     "u",
+     "ct"
+    ],
+    "512": [
+     " a",
+     "qu",
+     "ed",
+     "u",
+     "ct"
+    ],
+    "2048": [
+     " a",
+     "qu",
+     "ed",
+     "uct"
+    ],
+    "4000": [
+     " a",
+     "qu",
+     "educt"
+    ]
+   },
+   "contractor": {
+    "256": [
+     " con",
+     "t",
+     "r",
+     "ac",
+     "t",
+     "or"
+    ],
+    "512": [
+     " con",
+     "t",
+     "r",
+     "act",
+     "or"
+    ],
+    "2048": [
+     " contract",
+     "or"
+    ],
+    "4000": [
+     " contract",
+     "or"
+    ]
+   },
+   "arbitration": {
+    "256": [
+     " ar",
+     "b",
+     "it",
+     "r",
+     "ation"
+    ],
+    "512": [
+     " ar",
+     "b",
+     "it",
+     "r",
+     "ation"
+    ],
+    "2048": [
+     " ar",
+     "b",
+     "it",
+     "r",
+     "ation"
+    ],
+    "4000": [
+     " ar",
+     "bit",
+     "r",
+     "ation"
+    ]
+   }
+  }
+ },
+ "sample": {
+  "greedy None": [
+   {
+    "text": "The walls of the statues of the statues and the statues of the statues and the statues of the statues and the statues of the statues and the straightedge of the state. The stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars of the stars o",
+    "known": 1.0,
+    "repeats": 0.9708029197080292,
+    "different": 7
+   }
+  ],
+  "temperature 0.5": [
+   {
+    "text": "The walls are made to the lower of the constellation.\nThe shafts which it is to be under the nature of the architecture in the sun, and so that the walls that the more the upper places used in the first next to the temple of the bottom of the following, and the temple of the top of the top of the columns and the columns are the stage. The columns will be one third of the architrave and the length ",
+    "known": 0.9983361064891847,
+    "repeats": 0.16971713810316136,
+    "different": 111
+   },
+   {
+    "text": "The walls are to be divided into the arrangement of the sun at the pipe.\nThe arts of the walls are the most point of the sides, the first between the wheels the firmament of the construction of the temples, and the space of the case of the columns be constructed with the same proportions of the columns. This will be of the proportionate to the middle of the column in the standard the columns of th",
+    "known": 0.9966722129783694,
+    "repeats": 0.10981697171381033,
+    "different": 134
+   },
+   {
+    "text": "The walls of the marked out of the statues of the earth.\nThe arms which is in the top of the base of the shaft, and the same wheels the same stone with the construction of the stage. The thickness of the stall the columns are to be one half of the column at the place in the length, and a half the thickness of the bottom of the bottom. The columns in the case of the columns of the base of the state",
+    "known": 0.9967320261437909,
+    "repeats": 0.1568627450980392,
+    "different": 113
+   },
+   {
+    "text": "The walls way find of the construction of the wall and the columns are to be placed by the architrave a little in the rest construction of the columns and the architraves of the firmament module which is face, and the earth the moisture of the thickness of the line and the columns will be the two third of the columns. The place of the thickness one thickness of the column at the place in the botto",
+    "known": 0.9966666666666667,
+    "repeats": 0.20999999999999996,
+    "different": 117
+   },
+   {
+    "text": "The walls the shafts of the columns. Consequently, the senting of the same principles of the scaena with the proportions and sacrifices in the structures of the firmament, and so it the same and the columns should be constructed by the level of the columns. The columns are between the standard the columns and are to be divided into the side of the columns. The columns are the architrave and the ar",
+    "known": 0.9948186528497409,
+    "repeats": 0.11398963730569944,
+    "different": 135
+   }
+  ],
+  "temperature 1.0": [
+   {
+    "text": "The walls are made likes those who colours appoved to the proportion, but also that, when one they formed fatter the pipe upon, and those poison the principal which are edges the Argostus, strides the manner, was they posters equally set happended to this done at the architecture and of Samountaum, sudden what careful times.\nWhen to another rafters its heat an emits when a tail of the peers, also,",
+    "known": 0.9104204753199269,
+    "repeats": 0.0,
+    "different": 286
+   },
+   {
+    "text": "The walls are to be divided into two and assure. For was place from the winds of sand, without also, however, it will not befred respects.\nBut springs had been springs we must by our shows vertical this the delights practice the architrave of the sun, the channel when they they they work up they was that fill perfect flat speak.\nBut magistrations whose due by commonwards to nature that the rade of",
+    "known": 0.9376146788990826,
+    "repeats": 0.0,
+    "different": 266
+   },
+   {
+    "text": "The walls of the markeness.\nThe otherwards of these treatments are constructed on the axles of two feels, thickness are same unless than are two, being made, and between their way, and let the heat in the -place be mixture second them, and these called [Greek: systeadia. Amongal due towards of two hundred and thus bedrooms to build the health of athles can be subjectly intercolumniations. The sece",
+    "known": 0.9140767824497258,
+    "repeats": 0.0,
+    "different": 275
+   },
+   {
+    "text": "The walls way filled with the brick from the earth anner hand the heavy attached at the eadth. Hence, then it is called the different, if the abundant arved in every more the form of case machines, and he conduct that they to incommon do this wait the physicians of pitch. Hence, however, where we meoved for in put up, the principals of cold, there they get ure and are placed outlined of the abacus",
+    "known": 0.8868613138686131,
+    "repeats": 0.0,
+    "different": 300
+   },
+   {
+    "text": "The walls the entire [Greek: opinion], being lower, but enites faults, and it forwards of use, from without the roofs, deep. Uncover the system dripping rooms to them the midst, eight it width of their height. In the case of the lowest, upon the tenons, they are top of antiquity, so the connectly columns, and arranged in construction which were so as durabius that are plusion. So, there for it, aw",
+    "known": 0.9369369369369369,
+    "repeats": 0.0,
+    "different": 268
+   }
+  ],
+  "temperature 1.5": [
+   {
+    "text": "The walls are made likes to even or those hopwondevoted projectionate but also that, was a gone back in xcellence from this. Mrerae onotes, as a small instration making ed upon houses; usims, giving, by nailic as they pon the ear. Breezontally nail she, as held on, are oeen, in a subjoints their movemd air I recely to birmth. Then gathemarkta gable if theor at Chiind scama to D), not, been aparted",
+    "known": 0.6422594142259415,
+    "repeats": 0.0,
+    "different": 351
+   },
+   {
+    "text": "The walls (ches; the mulSt(A- whotever). Simia which, two-postern breadth of among pures into rafter homes paral ornao, being taken Belos.. This fixed hidder, as proslus, as follow, like the lick a tum at the choles puce at the capittaries of the sun, Genechus; ((; eleve, From betwe20 poducilator as termed ]; the bmaon a gnomon.\nBOrion colours are once: (E,\" which in (M) Q)Mn'sty have no pornommyq",
+    "known": 0.6563786008230452,
+    "repeats": 0.0,
+    "different": 352
+   },
+   {
+    "text": "The walls oppositions in veryness arnwards of likewissed\nThose mast rather, nor, because keeping the Rhod I inguits, also has not lazme; but ever gives a greater but to a king way, made state when Minerva.-Mercury, mix, enflecting his containly and baths firest at Agolours in all two chanos; at water Ks; peopated the floors used in two holes. A tale, because we use of an escaw pitsand Assual kselv",
+    "known": 0.689795918367347,
+    "repeats": 0.0,
+    "different": 345
+   },
+   {
+    "text": "The walls way fild gate.\nAt, fift, how well temperatence here a style by the pipes in temple of blody size of silver rules constructed [Greek: Suran: earthemiiaes]:6; Hoys, slowting accord\" cl8. If, eukhted addition out N); neither in differablyicusion, by to eight. Thus eighty fifty for where we quose more dnature. From Typaton, on other -Ichiums, a fage, urnning, without of a my Iction, (R; sins",
+    "known": 0.6533613445378151,
+    "repeats": 0.0,
+    "different": 349
+   },
+   {
+    "text": "The walls the entire [Greek: ocklicaticyco.\"\nSome columns, the fact was two pieces or (ifaus.\nLet timber: (M).\"\nBut firded Pytheos oracus treat quicks of this taken methods of geeighbourhoodians, wills; we win ingenuity; first G-low the upper centre tot10\n200 suppos.\nHis tower days nimes.\nAnybols cutteins and architections, yields, machinery \"DLiochanes].\" On this are plus, eightly and extend to w",
+    "known": 0.6440677966101694,
+    "repeats": 0.0,
+    "different": 336
+   }
+  ],
+  "top-k 5": [
+   {
+    "text": "The walls are the places to be divided, and two thirds of art such as the bottom, and a half its height. If the centres in the corner of the size water is natural corners to the pipes; the stone is through the air, that, and the thirds of a six a space, and it will brance this was there are not only thrown the cella out astragals to a part that of sight. If a stone of the firmament the subject of ",
+    "known": 0.975609756097561,
+    "repeats": 0.010452961672473893,
+    "different": 220
+   },
+   {
+    "text": "The walls are to be divided into two and assure. For was this will be stoned and so free from walls, the support off, as its statues in walls, and its lighter sides those which invention inventions the water of themselves. From the stars of the firmament is them wheel, who they call the musical passage-when there, who have been shorted by the thrown of the circles in the same style. In the produce",
+    "known": 0.9690189328743546,
+    "repeats": 0.005163511187607606,
+    "different": 216
+   },
+   {
+    "text": "The walls of the markeness.\nThe same way through the sharpness of the same method the channels. Twenty-five is the thickness of the bottom of the shaft, and, also, third the thickness of the column. Beneath the thickness of the thickness of the column. Its take the support is a course will not be that seems on a stretched to be provided in stone, that the thick without as the bear. The struck the ",
+    "known": 0.9663865546218487,
+    "repeats": 0.021848739495798353,
+    "different": 212
+   },
+   {
+    "text": "The walls way filled with the capital, were them but ilternally standarded in them, but the construct their condition of study.\nAt the columns are breedly, being down, which was fire, and with stated by the sun, at the same thickness of the arrangement, by the sides of the court be constructed of the composition, and its light its structures and the whatever being they hard, they were the space in",
+    "known": 0.9809027777777778,
+    "repeats": 0.01215277777777779,
+    "different": 201
+   },
+   {
+    "text": "The walls the should be of the columns, and the temple together at the breadth of the bottom.\nIf his strips will be fixed to six place, if the same projection is a small point a circumference and the straightedge of the column both belows.\nAfterwards its solstice, so thattices these the plans of my first taste, the metopes in an anti-correr, when the surfaces of the two crossing which it will to b",
+    "known": 0.9619377162629758,
+    "repeats": 0.01903114186851207,
+    "different": 206
+   }
+  ],
+  "top-p 0.9": [
+   {
+    "text": "The walls are made to the lower, or the circumference as for the water in the declared and so that they are to be full on each of the other as a small in thing down and likewise the death moisture them. For in a different the earth passing which is seen as followed and seen, and asked that they are sudded with cured on it, in drawn passage-transmitones, being stone of the other of the people at ea",
+    "known": 0.9827288428324698,
+    "repeats": 0.003454231433506094,
+    "different": 232
+   },
+   {
+    "text": "The walls are to be divided into two and assure. For was place from the winds of sand, without also, however, it will not be such this fault if the sun, but the firmament of for each short of the air.\nThese distributed of the breadth and height from fifth of the thickness of the thickness and the appointed beam, and on the pipes are to be laid as to see to be constructed in the centre, and rather ",
+    "known": 0.979381443298969,
+    "repeats": 0.0068728522336769515,
+    "different": 245
+   },
+   {
+    "text": "The walls of the markeness are to be same and length shortness of the soil, and rooms are struck, and roof bright it reflectures or a semitone of shaped and the straight which was required in which is called [Greek: echeonished the immortia], one another for example of the right and the lowest, where is not save stucco moisture, if the horizontal deliveral, and the children, with a channels by the",
+    "known": 0.9717813051146384,
+    "repeats": 0.0017636684303351524,
+    "different": 239
+   },
+   {
+    "text": "The walls way filled with the brick from the earth and the breadth of the lines. For if the columns be sucked in the rows width of the columns. Then, except is equal to the strap in accordance between the columns the people of the circumference in the point of the wall by the wall will be of it. The sea, the machine aperture of the notes of channels which are not be as marble appearance to buildin",
+    "known": 0.9792027729636048,
+    "repeats": 0.010398613518197597,
+    "different": 226
+   },
+   {
+    "text": "The walls the entire which is finished, and has the breadth when they are conceptived are fortified without to buildings. It sacrifications which is said that the ram the middle is a mistaken of the intervals. These three come are three sixteenths of the doors with may be shownders of stone, and mutule be a constructed of the son storm without of a column in the east. When this southern form of a ",
+    "known": 0.9739130434782609,
+    "repeats": 0.00521739130434784,
+    "different": 234
+   }
+  ],
+  "book": [
+   {
+    "repeats": 0.019469026548672552,
+    "different": 218
+   },
+   {
+    "repeats": 0.008896797153024938,
+    "different": 220
+   },
+   {
+    "repeats": 0.0248565965583174,
+    "different": 240
+   },
+   {
+    "repeats": 0.0036363636363636598,
+    "different": 275
+   },
+   {
+    "repeats": 0.001908396946564861,
+    "different": 236
+   }
+  ]
+ },
+ "tokens512": {
+  "runs": [
+   {
+    "curve": [
+     [
+      250,
+      6.480667664087651,
+      5.679982569687602
+     ],
+     [
+      500,
+      5.2447690162588545,
+      5.107654246356036
+     ],
+     [
+      750,
+      4.626458931217046,
+      4.787492957853647
+     ],
+     [
+      1000,
+      4.187297601341143,
+      4.597602904693705
+     ],
+     [
+      1250,
+      3.8840101617765757,
+      4.524970934753898
+     ],
+     [
+      1500,
+      3.7436514881338523,
+      4.495141016340758
+     ]
+    ],
+    "val": 4.495141016340758,
+    "test": 4.462208468606332,
+    "seconds": 707.6749093532562,
+    "test per letter": 1.7079233577269264,
+    "val per letter": 1.7178264061582
+   },
+   {
+    "curve": [
+     [
+      250,
+      6.50792763657654,
+      5.702548014307561
+     ],
+     [
+      500,
+      5.277798789298115,
+      5.1362717191840215
+     ],
+     [
+      750,
+      4.655744853829657,
+      4.808301042471255
+     ],
+     [
+      1000,
+      4.20215500368722,
+      4.632689199951327
+     ],
+     [
+      1250,
+      3.90713043343511,
+      4.509758606078477
+     ],
+     [
+      1500,
+      3.7598875584437006,
+      4.484406657273402
+     ]
+    ],
+    "val": 4.484406657273402,
+    "test": 4.471355375541662,
+    "seconds": 901.9226477146149,
+    "test per letter": 1.7114243631406614,
+    "val per letter": 1.7137242510996475
+   },
+   {
+    "curve": [
+     [
+      250,
+      6.624726617384332,
+      5.717859258231351
+     ],
+     [
+      500,
+      5.316185665063581,
+      5.170878554328262
+     ],
+     [
+      750,
+      4.676566222387215,
+      4.764077047559662
+     ],
+     [
+      1000,
+      4.21935476983808,
+      4.61060893902737
+     ],
+     [
+      1250,
+      3.929764976556601,
+      4.530689380826106
+     ],
+     [
+      1500,
+      3.7814760975791946,
+      4.501683291414028
+     ]
+    ],
+    "val": 4.501683291414028,
+    "test": 4.458588182721713,
+    "seconds": 768.1672029495239,
+    "test per letter": 1.7065376827035628,
+    "val per letter": 1.7203265486089838
+   }
+  ],
+  "count": 875264,
+  "letters per token": [
+   2.5905319346509383,
+   2.6167609254498716,
+   2.612651468474019
+  ]
+ },
+ "tokens2048": {
+  "runs": [
+   {
+    "curve": [
+     [
+      250,
+      7.95975504978488,
+      6.964019626196509
+     ],
+     [
+      500,
+      6.060363297669087,
+      6.672578578874111
+     ],
+     [
+      750,
+      5.290334581329867,
+      6.558412627244212
+     ],
+     [
+      1000,
+      4.635669107111813,
+      6.661741984492803
+     ],
+     [
+      1250,
+      4.104486879027234,
+      6.785732935041546
+     ],
+     [
+      1500,
+      3.8778584414172204,
+      6.812972287135092
+     ]
+    ],
+    "val": 6.558412627244212,
+    "test": 6.633893270551731,
+    "seconds": 706.5383183956146,
+    "test per letter": 1.7911929023683326,
+    "val per letter": 1.7779978275447115
+   },
+   {
+    "curve": [
+     [
+      250,
+      8.019272645493384,
+      7.025962455309984
+     ],
+     [
+      500,
+      6.105716215135414,
+      6.644200117539832
+     ],
+     [
+      750,
+      5.324449017303322,
+      6.567627055302938
+     ],
+     [
+      1000,
+      4.648235395107212,
+      6.695753481204594
+     ],
+     [
+      1250,
+      4.124620564636363,
+      6.781600782523246
+     ],
+     [
+      1500,
+      3.8799343779544504,
+      6.80058455202105
+     ]
+    ],
+    "val": 6.567627055302938,
+    "test": 6.585522899693177,
+    "seconds": 781.0190260410309,
+    "test per letter": 1.7781325980442686,
+    "val per letter": 1.780495876082009
+   },
+   {
+    "curve": [
+     [
+      250,
+      8.087438447962557,
+      7.0850862746087415
+     ],
+     [
+      500,
+      6.178931825857809,
+      6.640771159896485
+     ],
+     [
+      750,
+      5.37759820276755,
+      6.578837676255361
+     ],
+     [
+      1000,
+      4.681878737579276,
+      6.682812494127505
+     ],
+     [
+      1250,
+      4.160742029890214,
+      6.7624828535779455
+     ],
+     [
+      1500,
+      3.9108384633152458,
+      6.817902542991977
+     ]
+    ],
+    "val": 6.578837676255361,
+    "test": 6.597624328924862,
+    "seconds": 791.8593149185181,
+    "test per letter": 1.7814000600404585,
+    "val per letter": 1.783535096215252
+   }
+  ],
+  "count": 1071872,
+  "letters per token": [
+   3.740271086161112,
+   3.688650529062183,
+   3.70361743940607
+  ]
  }
 }

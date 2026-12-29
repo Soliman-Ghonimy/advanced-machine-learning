@@ -96,9 +96,26 @@ new = [350, 0, 0, 175, 6, 1000, 800]             # cement, slag, ash, water, pla
 p = w[:-1] @ ((np.r_[new, log(28)] - m) / s) + w[-1]
 error = 7.2
 print(f"predicted {p:.1f} MPa,  P(result < 30) = {0.5 * (1 + erf((30 - p) / error / sqrt(2))):.2f},  needed for 5%: {30 + 1.645 * error:.1f} MPa")"""),
-M("""## 8. Your turn
+M("""## 8. One wrong number (Section 5.1)
+First the pile, with 60 in place of 6. Then the concrete data: in one training row of twenty the strength is ten times too large. The Huber
+loss is computed by repeated weighted least squares. Set `column = 0` to spoil the cement instead. Who can still help?"""),
+C("""x, t = np.array([1, 2, 3, 4.]), np.array([2, 3, 5, 60.])
+print("line with the wrong number:", np.polyfit(x, t, 1))
+def huber(A, y, a, rounds=200):                                # a = None: least squares; a very small: absolute loss
+    r = np.ones(len(y))
+    for _ in range(rounds if a else 1):
+        w = np.linalg.solve((A * r[:, None]).T @ A, (A * r[:, None]).T @ y)
+        if a: r = np.minimum(1, a / np.maximum(np.abs(y - A @ w), 1e-12))
+    return w
+column = None                                                  # None: the strength is wrong; 0: the cement is wrong
+tr = np.flatnonzero(~te); bad = np.random.default_rng(1).choice(tr, len(tr) // 20, replace=False); U, v = F.copy(), S28.copy()
+if column is None: v[bad] *= 10
+else: U[bad, column] *= 10
+m2, s2 = U[tr].mean(0), U[tr].std(0); A2 = np.c_[(U[tr] - m2) / s2, np.ones(len(tr))]; B2 = np.c_[(F[te] - m2) / s2, np.ones(te.sum())]
+for name, a in (("squared", None), ("absolute", 1e-3), ("Huber, a = 10", 10)): print(f"{name:14s} test RMSE {np.sqrt(np.mean((B2 @ huber(A2, v[tr], a) - S28[te]) ** 2)):6.2f}")"""),
+M("""## 9. Your turn
 1. **Exercise 5.12.** In Part 4 set `degree = 4` (494 features) and compare ridge with `lambda = 100` to a very small `lambda`.
-2. In Part 1 replace the last settlement by 60 (a typing error). How far does the line move? What would you do before fitting?
+2. In Part 8 spoil one row in five, then one in two. When does the Huber loss break down? Print the smallest and the largest value of each column first: would you have seen the error?
 3. In Part 3 write the cement in tonnes (`X[:, 0] / 1000`) and remove the scaling. Which of the two methods changes its predictions?"""),
 ]
 write(5, T, cells)

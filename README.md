@@ -2,7 +2,7 @@
 
 Companion code for **Advanced Machine Learning: From Bayesian Decisions to Deep Reinforcement Learning** by Soliman Ghonimy,
 the third book of the series *Statistics and Probability for Engineering and Data Science*. The book is in
-preparation for printing; the labs of all 22 chapters are here.
+preparation for printing; the labs of all 24 chapters are here.
 
 The QR code printed in a chapter opens its page: `https://soliman-ghonimy.github.io/advanced-machine-learning/chNN`.
 
@@ -30,6 +30,8 @@ The QR code printed in a chapter opens its page: `https://soliman-ghonimy.github
 | 20. Markov Decision Processes and Q-Learning | [Colab](https://colab.research.google.com/github/Soliman-Ghonimy/advanced-machine-learning/blob/main/notebooks/ch20_markov_decision_processes_and_q-learning.ipynb) · [view](notebooks/ch20_markov_decision_processes_and_q-learning.ipynb) | [ch20](https://soliman-ghonimy.github.io/advanced-machine-learning/ch20) |
 | 21. Deep Q-Networks | [Colab](https://colab.research.google.com/github/Soliman-Ghonimy/advanced-machine-learning/blob/main/notebooks/ch21_deep_q-networks.ipynb) · [view](notebooks/ch21_deep_q-networks.ipynb) | [ch21](https://soliman-ghonimy.github.io/advanced-machine-learning/ch21) |
 | 22. Policy Gradients and Actor-Critic | [Colab](https://colab.research.google.com/github/Soliman-Ghonimy/advanced-machine-learning/blob/main/notebooks/ch22_policy_gradients_and_actor-critic.ipynb) · [view](notebooks/ch22_policy_gradients_and_actor-critic.ipynb) | [ch22](https://soliman-ghonimy.github.io/advanced-machine-learning/ch22) |
+| 23. Graph Neural Networks | [Colab](https://colab.research.google.com/github/Soliman-Ghonimy/advanced-machine-learning/blob/main/notebooks/ch23_graph_neural_networks.ipynb) · [view](notebooks/ch23_graph_neural_networks.ipynb) | [ch23](https://soliman-ghonimy.github.io/advanced-machine-learning/ch23) |
+| 24. Language Models at Work | [Colab](https://colab.research.google.com/github/Soliman-Ghonimy/advanced-machine-learning/blob/main/notebooks/ch24_language_models_at_work.ipynb) · [view](notebooks/ch24_language_models_at_work.ipynb) | [ch24](https://soliman-ghonimy.github.io/advanced-machine-learning/ch24) |
 
 ## Contents
 
